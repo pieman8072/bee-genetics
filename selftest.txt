@@ -1,0 +1,325 @@
+PASS forest product game:honeycomb exists
+PASS meadow product game:honeycomb exists
+PASS tundra product game:honeycomb exists
+PASS arid product game:honeycomb exists
+PASS arid product game:resin exists
+PASS common product game:honeycomb exists
+PASS cultivated product game:honeycomb exists
+PASS noble product game:honeycomb exists
+PASS noble product beegenetics:royaljelly exists
+PASS diligent product game:honeycomb exists
+PASS diligent product game:beeswax exists
+PASS industrious product game:honeycomb exists
+PASS industrious product game:beeswax exists
+PASS imperial product game:honeycomb exists
+PASS imperial product beegenetics:royaljelly exists
+PASS temporal product game:honeycomb exists
+PASS temporal product game:gear-rusty exists
+PASS all 33 bee items registered
+PASS blank gene sample is ItemGeneSample
+PASS filled gene sample is ItemGeneSample
+PASS gene template is ItemGeneTemplate
+PASS bee scoop is ItemBeeScoop
+PASS bee scoop wears out
+PASS mutagen registered
+PASS royaljelly registered
+PASS machinecasing registered
+PASS upgrade-production registered and recognised
+PASS upgrade-lifespan registered and recognised
+PASS upgrade-mutation registered and recognised
+PASS upgrade-climate registered and recognised
+PASS upgrade-automation registered and recognised
+PASS apiary is BlockApiary
+PASS apiary block entity is BlockEntityApiary
+PASS industrialapiary is BlockBeeMachine (mechanical power block)
+PASS industrialapiary block entity is BlockEntityIndustrialApiary
+PASS industrialapiary has the MPConsumer behaviour
+PASS industrialapiary takes power from above and below only
+PASS mutatron is BlockBeeMachine (mechanical power block)
+PASS mutatron block entity is BlockEntityMutatron
+PASS mutatron has the MPConsumer behaviour
+PASS mutatron takes power from above and below only
+PASS sampler is BlockBeeMachine (mechanical power block)
+PASS sampler block entity is BlockEntitySampler
+PASS sampler has the MPConsumer behaviour
+PASS sampler takes power from above and below only
+PASS imprinter is BlockBeeMachine (mechanical power block)
+PASS imprinter block entity is BlockEntityImprinter
+PASS imprinter has the MPConsumer behaviour
+PASS imprinter takes power from above and below only
+PASS replicator is BlockBeeMachine (mechanical power block)
+PASS replicator block entity is BlockEntityReplicator
+PASS replicator has the MPConsumer behaviour
+PASS replicator takes power from above and below only
+PASS every block and item except filled samples is in the Bee Genetics tab
+PASS creative tab name 'game:tabname-beegenetics' translated
+PASS grid recipe makes beescoop
+PASS grid recipe makes apiary
+PASS grid recipe makes machinecasing
+PASS grid recipe makes industrialapiary
+PASS grid recipe makes mutatron
+PASS grid recipe makes sampler
+PASS grid recipe makes imprinter
+PASS grid recipe makes replicator
+PASS grid recipe makes mutagen
+PASS grid recipe makes genesample-blank
+PASS grid recipe makes genetemplate
+PASS grid recipe makes upgrade-production
+PASS grid recipe makes upgrade-lifespan
+PASS grid recipe makes upgrade-mutation
+PASS grid recipe makes upgrade-climate
+PASS grid recipe makes upgrade-automation
+INFO 16 distinct outputs from 17 grid recipes
+PASS species name 'beegenetics:species-forest' translated
+PASS species name 'beegenetics:species-meadow' translated
+PASS species name 'beegenetics:species-tundra' translated
+PASS species name 'beegenetics:species-arid' translated
+PASS species name 'beegenetics:species-common' translated
+PASS species name 'beegenetics:species-cultivated' translated
+PASS species name 'beegenetics:species-noble' translated
+PASS species name 'beegenetics:species-diligent' translated
+PASS species name 'beegenetics:species-industrious' translated
+PASS species name 'beegenetics:species-imperial' translated
+PASS species name 'beegenetics:species-temporal' translated
+PASS chromosome name 'beegenetics:chromosome-species' translated
+PASS chromosome name 'beegenetics:chromosome-speed' translated
+PASS allele name 'beegenetics:allele-speed-slowest' translated
+PASS allele name 'beegenetics:allele-speed-slow' translated
+PASS allele name 'beegenetics:allele-speed-normal' translated
+PASS allele name 'beegenetics:allele-speed-fast' translated
+PASS allele name 'beegenetics:allele-speed-fastest' translated
+PASS chromosome name 'beegenetics:chromosome-lifespan' translated
+PASS allele name 'beegenetics:allele-lifespan-shortest' translated
+PASS allele name 'beegenetics:allele-lifespan-short' translated
+PASS allele name 'beegenetics:allele-lifespan-normal' translated
+PASS allele name 'beegenetics:allele-lifespan-long' translated
+PASS allele name 'beegenetics:allele-lifespan-longest' translated
+PASS chromosome name 'beegenetics:chromosome-fertility' translated
+PASS allele name 'beegenetics:allele-fertility-1' translated
+PASS allele name 'beegenetics:allele-fertility-2' translated
+PASS allele name 'beegenetics:allele-fertility-3' translated
+PASS allele name 'beegenetics:allele-fertility-4' translated
+PASS chromosome name 'beegenetics:chromosome-tolerance' translated
+PASS allele name 'beegenetics:allele-tolerance-none' translated
+PASS allele name 'beegenetics:allele-tolerance-low' translated
+PASS allele name 'beegenetics:allele-tolerance-medium' translated
+PASS allele name 'beegenetics:allele-tolerance-high' translated
+PASS status 'beegenetics:status-idle' translated
+PASS status 'beegenetics:status-working' translated
+PASS status 'beegenetics:status-nopower' translated
+PASS status 'beegenetics:status-full' translated
+PASS status 'beegenetics:status-noqueen' translated
+PASS status 'beegenetics:status-nodrone' translated
+PASS status 'beegenetics:status-toocold' translated
+PASS status 'beegenetics:status-toohot' translated
+PASS status 'beegenetics:status-needprincess' translated
+PASS status 'beegenetics:status-needdrone' translated
+PASS status 'beegenetics:status-needmutagen' translated
+PASS status 'beegenetics:status-nomutation' translated
+PASS status 'beegenetics:status-needbee' translated
+PASS status 'beegenetics:status-needblank' translated
+PASS status 'beegenetics:status-needtemplate' translated
+PASS status 'beegenetics:status-nospecies' translated
+PASS machine title 'beegenetics:machine-apiary' translated
+PASS slot label 'beegenetics:slot-queen' translated
+PASS apiary dialog slot 0 exists
+PASS slot label 'beegenetics:slot-drone' translated
+PASS apiary dialog slot 1 exists
+PASS slot label 'beegenetics:slot-products' translated
+PASS apiary dialog slot 2 exists
+PASS apiary dialog slot 3 exists
+PASS apiary dialog slot 4 exists
+PASS apiary dialog slot 5 exists
+PASS apiary dialog slot 6 exists
+PASS apiary dialog slot 7 exists
+PASS apiary dialog slot 8 exists
+PASS apiary dialog slot 9 exists
+PASS apiary dialog slot 10 exists
+PASS apiary dialog shows every slot
+PASS machine title 'beegenetics:machine-industrialapiary' translated
+PASS slot label 'beegenetics:slot-queen' translated
+PASS industrialapiary dialog slot 0 exists
+PASS slot label 'beegenetics:slot-drone' translated
+PASS industrialapiary dialog slot 1 exists
+PASS slot label 'beegenetics:slot-products' translated
+PASS industrialapiary dialog slot 2 exists
+PASS industrialapiary dialog slot 3 exists
+PASS industrialapiary dialog slot 4 exists
+PASS industrialapiary dialog slot 5 exists
+PASS industrialapiary dialog slot 6 exists
+PASS industrialapiary dialog slot 7 exists
+PASS industrialapiary dialog slot 8 exists
+PASS industrialapiary dialog slot 9 exists
+PASS industrialapiary dialog slot 10 exists
+PASS slot label 'beegenetics:slot-upgrades' translated
+PASS industrialapiary dialog slot 11 exists
+PASS industrialapiary dialog slot 12 exists
+PASS industrialapiary dialog slot 13 exists
+PASS industrialapiary dialog slot 14 exists
+PASS industrialapiary dialog shows every slot
+PASS machine title 'beegenetics:machine-mutatron' translated
+PASS slot label 'beegenetics:slot-princess' translated
+PASS mutatron dialog slot 0 exists
+PASS slot label 'beegenetics:slot-drone' translated
+PASS mutatron dialog slot 1 exists
+PASS slot label 'beegenetics:slot-mutagen' translated
+PASS mutatron dialog slot 2 exists
+PASS slot label 'beegenetics:slot-output' translated
+PASS mutatron dialog slot 3 exists
+PASS mutatron dialog shows every slot
+PASS machine title 'beegenetics:machine-sampler' translated
+PASS slot label 'beegenetics:slot-bee' translated
+PASS sampler dialog slot 0 exists
+PASS slot label 'beegenetics:slot-blanksample' translated
+PASS sampler dialog slot 1 exists
+PASS slot label 'beegenetics:slot-output' translated
+PASS sampler dialog slot 2 exists
+PASS sampler dialog shows every slot
+PASS machine title 'beegenetics:machine-imprinter' translated
+PASS slot label 'beegenetics:slot-bee' translated
+PASS imprinter dialog slot 0 exists
+PASS slot label 'beegenetics:slot-template' translated
+PASS imprinter dialog slot 1 exists
+PASS slot label 'beegenetics:slot-output' translated
+PASS imprinter dialog slot 2 exists
+PASS imprinter dialog shows every slot
+PASS machine title 'beegenetics:machine-replicator' translated
+PASS slot label 'beegenetics:slot-template' translated
+PASS replicator dialog slot 0 exists
+PASS slot label 'beegenetics:slot-mutagen' translated
+PASS replicator dialog slot 1 exists
+PASS slot label 'beegenetics:slot-jelly' translated
+PASS replicator dialog slot 2 exists
+PASS slot label 'beegenetics:slot-output' translated
+PASS replicator dialog slot 3 exists
+PASS replicator dialog shows every slot
+PASS text 'beegenetics:info-genes' translated
+PASS text 'beegenetics:info-gene-pure' translated
+PASS text 'beegenetics:info-gene-mixed' translated
+PASS text 'beegenetics:info-climate' translated
+PASS text 'beegenetics:info-mate' translated
+PASS text 'beegenetics:info-age' translated
+PASS text 'beegenetics:info-template-empty' translated
+PASS text 'beegenetics:info-template-nospecies' translated
+PASS text 'beegenetics:info-progress' translated
+PASS text 'beegenetics:info-power' translated
+PASS text 'beegenetics:info-notconnected' translated
+PASS text 'beegenetics:name-genesample' translated
+PASS text 'beegenetics:blockhelp-open' translated
+PASS text 'beegenetics:handbook-guide-title' translated
+PASS text 'beegenetics:handbook-guide-text' translated
+PASS forest default genome is valid and pure
+PASS meadow default genome is valid and pure
+PASS tundra default genome is valid and pure
+PASS arid default genome is valid and pure
+PASS common default genome is valid and pure
+PASS cultivated default genome is valid and pure
+PASS noble default genome is valid and pure
+PASS diligent default genome is valid and pure
+PASS industrious default genome is valid and pure
+PASS imperial default genome is valid and pure
+PASS temporal default genome is valid and pure
+PASS species codes are unique
+PASS mutation forest+meadow->common uses known species
+PASS mutation forest+tundra->common uses known species
+PASS mutation meadow+arid->common uses known species
+PASS mutation forest+common->cultivated uses known species
+PASS mutation meadow+common->cultivated uses known species
+PASS mutation tundra+common->cultivated uses known species
+PASS mutation arid+common->cultivated uses known species
+PASS mutation common+cultivated->noble uses known species
+PASS mutation common+cultivated->diligent uses known species
+PASS mutation cultivated+diligent->industrious uses known species
+PASS mutation noble+industrious->imperial uses known species
+PASS mutation imperial+industrious->temporal uses known species
+PASS mutations work in either order
+PASS common + cultivated has two possible results
+PASS every non-wild species can be bred
+PASS dominant species (forest) shows over recessive (common), either order
+PASS dominant species shows when it is allele A too
+PASS two recessive species: allele A shows
+PASS dominant speed allele (slow) shows over fastest
+PASS genome survives saving
+PASS unknown alleles fall back to the species defaults
+PASS offspring take one allele from each parent (mutation off)
+PASS forest x meadow mutates into common (forced chance)
+PASS natural forest x meadow mutation rate is near 15%
+PASS cold hive gives tundra bees
+PASS hot hive gives arid bees
+PASS mild hive gives forest or meadow bees
+PASS forest bee works at 14 °C
+PASS forest bee stops at 40 °C (too hot)
+PASS forest bee stops at -20 °C (too cold)
+PASS extra tolerance (climate upgrades) widens the range
+PASS ItemBee.Create makes a forest princess
+PASS bee genome reads back
+PASS a bee without genes (creative) reads as its species' defaults
+PASS changing the species changes the item
+PASS queen remembers her mate
+PASS queen lifespan comes from her lifespan gene (short = 5)
+PASS drones stack, princesses don't
+PASS gene sample stores its gene
+PASS blank sample is blank
+PASS a filled sample without genes is not usable
+PASS crafting a template with a sample adds the gene and keeps the old ones
+PASS vanilla populated skep found
+PASS vanilla wild beehive found
+PASS scoop catches from a populated skep
+PASS emptied skep becomes an empty skep
+PASS scoop ignores empty skeps
+PASS scoop catches from a wild beehive
+PASS wild hive is used up
+PASS a catch is a princess and two drones of the same wild species
+PASS placed apiary has its block entity
+PASS apiary needs no power
+PASS empty apiary asks for bees
+PASS apiary queen slot refuses drones
+PASS princess without drone waits for a drone
+PASS princess and drone mate into a queen
+PASS mating uses one drone
+PASS queen stops when it is too hot
+PASS queen stops when it is too cold
+PASS no cycles pass while the climate is wrong
+PASS two cycles age the queen by two
+PASS old queen dies and leaves one princess and her fertility's drones (2)
+PASS the young carry forest and meadow genes
+INFO apiary products after one queen: 
+PASS the dead queen's slot is free
+PASS apiary saves its inventory
+PASS placed industrialapiary has its block entity
+PASS industrial apiary has a power consumer
+PASS industrial apiary without an axle has no power
+PASS industrial apiary without power waits
+PASS upgrades are counted and capped
+PASS upgrade slots refuse bees
+PASS two lifespan upgrades: short (5) becomes 3 cycles
+PASS automation puts the new princess back and mates her again
+PASS placed mutatron has its block entity
+PASS mutatron has a power consumer
+PASS empty mutatron asks for a princess
+PASS forest + forest can't mutate
+PASS forest + meadow + mutagen is ready
+PASS mutatron without power says so
+PASS mutatron runs the job
+PASS mutatron makes a common queen mated with a common drone
+PASS mutatron used the princess, the drone and one mutagen
+PASS mutatron waits while its output is full
+PASS placed sampler has its block entity
+PASS sampler runs the job
+PASS sampler makes a sample of one of the bee's genes
+PASS sampler used the bee and one blank
+PASS placed imprinter has its block entity
+PASS imprinter runs with a sample
+PASS imprinted drone has pure fastest speed
+PASS imprinter keeps the sample and does one bee at a time
+PASS imprinter runs with a template
+PASS imprinting a species gene turns the drone into that species
+PASS placed replicator has its block entity
+PASS replicator refuses a template without a species
+PASS replicator runs (drone)
+PASS replicator grows a noble drone with the template's speed
+PASS replicator runs (princess)
+PASS with royal jelly it grows a princess
+PASS replicator used mutagen and jelly, kept the template
+INFO temperature at the test site: 2.8 °C
+DONE 321 passed, 0 failed (game 1.22.7)

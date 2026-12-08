@@ -1,0 +1,11 @@
+  Determining projects to restore...
+  Restored /home/runner/work/bee-genetics/bee-genetics/BeeGenetics.csproj (in 58 ms).
+  BeeGenetics -> /home/runner/work/bee-genetics/bee-genetics/bin/Release/BeeGenetics.dll
+  Zipping directory "/home/runner/work/bee-genetics/bee-genetics/obj/package/" to "/home/runner/work/bee-genetics/bee-genetics/bin/Release/beegenetics_1.0.0.zip".
+  Packaged mod: /home/runner/work/bee-genetics/bee-genetics/bin/Release/beegenetics_1.0.0.zip
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:06.32

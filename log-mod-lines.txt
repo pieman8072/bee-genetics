@@ -1,0 +1,644 @@
+8.12.2026 23:06:14 [Notification] External Origins in load order: modorigin@~/work/bee-genetics/bee-genetics/vs/assets/creative/, modorigin@~/work/bee-genetics/bee-genetics/vs/assets/survival/, mod@beegenetics_1.0.0.zip, mod@vintagedoctor_1.13.1.zip
+8.12.2026 23:06:14 [Notification] Mods, sorted by dependency: game, beegenetics, vintagedoctor, creative, survival
+8.12.2026 23:06:14 [Server Notification] External Origins in load order: modorigin@~/work/bee-genetics/bee-genetics/vs/assets/creative/, modorigin@~/work/bee-genetics/bee-genetics/vs/assets/survival/, mod@beegenetics_1.0.0.zip, mod@vintagedoctor_1.13.1.zip
+8.12.2026 23:06:14 [Server Notification] Mods, sorted by dependency: game, beegenetics, vintagedoctor, creative, survival
+8.12.2026 23:06:14.543 [VerboseDebug] [beegenetics] Check for mod systems in mod /tmp/tmp.76LhXD3K7p/data/Cache/unpack/beegenetics_1.0.0.zip_e0b6334e2a85/BeeGenetics.dll
+8.12.2026 23:06:14.546 [VerboseDebug] [beegenetics] Loaded assembly /tmp/tmp.76LhXD3K7p/data/Cache/unpack/beegenetics_1.0.0.zip_e0b6334e2a85/BeeGenetics.dll
+8.12.2026 23:06:14.561 [VerboseDebug] Instantiate mod systems for beegenetics
+8.12.2026 23:06:22 [Notification]         BeeGenetics.BeeGeneticsModSystem
+8.12.2026 23:06:22 [Notification]     Mod 'beegenetics_1.0.0.zip' (beegenetics):
+8.12.2026 23:06:22 [Notification] [beegenetics] SelfTestOnStart is on: the self-test will run once the world is loaded.
+8.12.2026 23:06:22 [Server Notification]         BeeGenetics.BeeGeneticsModSystem
+8.12.2026 23:06:22 [Server Notification]     Mod 'beegenetics_1.0.0.zip' (beegenetics):
+8.12.2026 23:06:22 [Server Notification] [beegenetics] SelfTestOnStart is on: the self-test will run once the world is loaded.
+8.12.2026 23:06:22.671 [VerboseDebug] Starting system: BeeGeneticsModSystem
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] DONE 321 passed, 0 failed (game 1.22.7)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] INFO 16 distinct outputs from 17 grid recipes
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] INFO apiary products after one queen: 
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] INFO temperature at the test site: 2.8 °C
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS ItemBee.Create makes a forest princess
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS a bee without genes (creative) reads as its species' defaults
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS a catch is a princess and two drones of the same wild species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS a filled sample without genes is not usable
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS all 33 bee items registered
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-1' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-2' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-3' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-4' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-long' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-longest' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-normal' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-short' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-shortest' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-fast' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-fastest' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-normal' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-slow' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-slowest' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-high' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-low' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-medium' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-none' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary block entity is BlockEntityApiary
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog shows every slot
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 0 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 1 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 10 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 2 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 3 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 4 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 5 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 6 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 7 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 8 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 9 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary is BlockApiary
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary needs no power
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary queen slot refuses drones
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS apiary saves its inventory
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS arid default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS arid product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS arid product game:resin exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS automation puts the new princess back and mates her again
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS bee genome reads back
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS bee scoop is ItemBeeScoop
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS bee scoop wears out
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS blank gene sample is ItemGeneSample
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS blank sample is blank
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS changing the species changes the item
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-fertility' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-lifespan' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-species' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-speed' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-tolerance' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS cold hive gives tundra bees
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS common + cultivated has two possible results
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS common default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS common product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS crafting a template with a sample adds the gene and keeps the old ones
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS creative tab name 'game:tabname-beegenetics' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS cultivated default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS cultivated product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS diligent default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS diligent product game:beeswax exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS diligent product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS dominant species (forest) shows over recessive (common), either order
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS dominant species shows when it is allele A too
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS dominant speed allele (slow) shows over fastest
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS drones stack, princesses don't
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS emptied skep becomes an empty skep
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS empty apiary asks for bees
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS empty mutatron asks for a princess
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS every block and item except filled samples is in the Bee Genetics tab
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS every non-wild species can be bred
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS extra tolerance (climate upgrades) widens the range
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS filled gene sample is ItemGeneSample
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS forest + forest can't mutate
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS forest + meadow + mutagen is ready
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS forest bee stops at -20 °C (too cold)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS forest bee stops at 40 °C (too hot)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS forest bee works at 14 °C
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS forest default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS forest product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS forest x meadow mutates into common (forced chance)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS gene sample stores its gene
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS gene template is ItemGeneTemplate
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS genome survives saving
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes apiary
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes beescoop
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes genesample-blank
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes genetemplate
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes imprinter
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes industrialapiary
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes machinecasing
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes mutagen
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes mutatron
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes replicator
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes sampler
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-automation
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-climate
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-lifespan
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-mutation
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-production
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS hot hive gives arid bees
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imperial default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imperial product beegenetics:royaljelly exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imperial product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinted drone has pure fastest speed
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter block entity is BlockEntityImprinter
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter dialog shows every slot
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter dialog slot 0 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter dialog slot 1 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter dialog slot 2 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter has the MPConsumer behaviour
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter is BlockBeeMachine (mechanical power block)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter keeps the sample and does one bee at a time
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter runs with a sample
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter runs with a template
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinter takes power from above and below only
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS imprinting a species gene turns the drone into that species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrial apiary has a power consumer
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrial apiary without an axle has no power
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrial apiary without power waits
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary block entity is BlockEntityIndustrialApiary
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog shows every slot
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 0 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 1 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 10 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 11 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 12 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 13 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 14 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 2 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 3 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 4 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 5 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 6 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 7 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 8 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 9 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary has the MPConsumer behaviour
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary is BlockBeeMachine (mechanical power block)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrialapiary takes power from above and below only
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrious default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrious product game:beeswax exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS industrious product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-apiary' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-imprinter' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-industrialapiary' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-mutatron' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-replicator' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-sampler' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS machinecasing registered
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mating uses one drone
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS meadow default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS meadow product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mild hive gives forest or meadow bees
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutagen registered
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation arid+common->cultivated uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation common+cultivated->diligent uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation common+cultivated->noble uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation cultivated+diligent->industrious uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation forest+common->cultivated uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation forest+meadow->common uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation forest+tundra->common uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation imperial+industrious->temporal uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation meadow+arid->common uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation meadow+common->cultivated uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation noble+industrious->imperial uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutation tundra+common->cultivated uses known species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutations work in either order
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron block entity is BlockEntityMutatron
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron dialog shows every slot
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron dialog slot 0 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron dialog slot 1 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron dialog slot 2 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron dialog slot 3 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron has a power consumer
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron has the MPConsumer behaviour
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron is BlockBeeMachine (mechanical power block)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron makes a common queen mated with a common drone
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron runs the job
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron takes power from above and below only
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron used the princess, the drone and one mutagen
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron waits while its output is full
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS mutatron without power says so
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS natural forest x meadow mutation rate is near 15%
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS no cycles pass while the climate is wrong
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS noble default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS noble product beegenetics:royaljelly exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS noble product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS offspring take one allele from each parent (mutation off)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS old queen dies and leaves one princess and her fertility's drones (2)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS placed apiary has its block entity
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS placed imprinter has its block entity
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS placed industrialapiary has its block entity
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS placed mutatron has its block entity
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS placed replicator has its block entity
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS placed sampler has its block entity
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS princess and drone mate into a queen
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS princess without drone waits for a drone
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS queen lifespan comes from her lifespan gene (short = 5)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS queen remembers her mate
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS queen stops when it is too cold
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS queen stops when it is too hot
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator block entity is BlockEntityReplicator
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator dialog shows every slot
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator dialog slot 0 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator dialog slot 1 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator dialog slot 2 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator dialog slot 3 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator grows a noble drone with the template's speed
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator has the MPConsumer behaviour
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator is BlockBeeMachine (mechanical power block)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator refuses a template without a species
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator runs (drone)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator runs (princess)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator takes power from above and below only
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS replicator used mutagen and jelly, kept the template
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS royaljelly registered
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler block entity is BlockEntitySampler
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler dialog shows every slot
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler dialog slot 0 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler dialog slot 1 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler dialog slot 2 exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler has the MPConsumer behaviour
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler is BlockBeeMachine (mechanical power block)
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler makes a sample of one of the bee's genes
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler runs the job
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler takes power from above and below only
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS sampler used the bee and one blank
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS scoop catches from a populated skep
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS scoop catches from a wild beehive
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS scoop ignores empty skeps
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-bee' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-blanksample' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-drone' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-jelly' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-mutagen' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-output' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-princess' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-products' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-queen' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-template' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-upgrades' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species codes are unique
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-arid' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-common' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-cultivated' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-diligent' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-forest' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-imperial' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-industrious' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-meadow' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-noble' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-temporal' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-tundra' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-full' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-idle' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needbee' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needblank' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needdrone' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needmutagen' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needprincess' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needtemplate' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nodrone' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nomutation' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nopower' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-noqueen' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nospecies' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-toocold' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-toohot' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-working' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS temporal default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS temporal product game:gear-rusty exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS temporal product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:blockhelp-open' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:handbook-guide-text' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:handbook-guide-title' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-age' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-climate' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-gene-mixed' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-gene-pure' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-genes' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-mate' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-notconnected' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-power' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-progress' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-template-empty' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-template-nospecies' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:name-genesample' translated
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS the dead queen's slot is free
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS the young carry forest and meadow genes
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS tundra default genome is valid and pure
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS tundra product game:honeycomb exists
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS two cycles age the queen by two
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS two lifespan upgrades: short (5) becomes 3 cycles
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS two recessive species: allele A shows
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS unknown alleles fall back to the species defaults
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS upgrade slots refuse bees
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS upgrade-automation registered and recognised
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS upgrade-climate registered and recognised
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS upgrade-lifespan registered and recognised
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS upgrade-mutation registered and recognised
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS upgrade-production registered and recognised
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS upgrades are counted and capped
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS vanilla populated skep found
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS vanilla wild beehive found
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS wild hive is used up
+8.12.2026 23:06:36 [Notification] [beegenetics] [selftest] PASS with royal jelly it grows a princess
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] DONE 321 passed, 0 failed (game 1.22.7)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] INFO 16 distinct outputs from 17 grid recipes
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] INFO apiary products after one queen: 
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] INFO temperature at the test site: 2.8 °C
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS ItemBee.Create makes a forest princess
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS a bee without genes (creative) reads as its species' defaults
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS a catch is a princess and two drones of the same wild species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS a filled sample without genes is not usable
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS all 33 bee items registered
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-1' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-2' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-3' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-4' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-long' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-longest' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-normal' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-short' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-shortest' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-fast' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-fastest' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-normal' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-slow' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-slowest' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-high' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-low' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-medium' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-none' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary block entity is BlockEntityApiary
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog shows every slot
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 0 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 1 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 10 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 2 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 3 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 4 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 5 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 6 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 7 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 8 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary dialog slot 9 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary is BlockApiary
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary needs no power
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary queen slot refuses drones
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS apiary saves its inventory
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS arid default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS arid product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS arid product game:resin exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS automation puts the new princess back and mates her again
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS bee genome reads back
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS bee scoop is ItemBeeScoop
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS bee scoop wears out
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS blank gene sample is ItemGeneSample
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS blank sample is blank
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS changing the species changes the item
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-fertility' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-lifespan' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-species' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-speed' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-tolerance' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS cold hive gives tundra bees
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS common + cultivated has two possible results
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS common default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS common product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS crafting a template with a sample adds the gene and keeps the old ones
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS creative tab name 'game:tabname-beegenetics' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS cultivated default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS cultivated product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS diligent default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS diligent product game:beeswax exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS diligent product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS dominant species (forest) shows over recessive (common), either order
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS dominant species shows when it is allele A too
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS dominant speed allele (slow) shows over fastest
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS drones stack, princesses don't
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS emptied skep becomes an empty skep
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS empty apiary asks for bees
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS empty mutatron asks for a princess
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS every block and item except filled samples is in the Bee Genetics tab
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS every non-wild species can be bred
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS extra tolerance (climate upgrades) widens the range
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS filled gene sample is ItemGeneSample
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS forest + forest can't mutate
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS forest + meadow + mutagen is ready
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS forest bee stops at -20 °C (too cold)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS forest bee stops at 40 °C (too hot)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS forest bee works at 14 °C
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS forest default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS forest product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS forest x meadow mutates into common (forced chance)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS gene sample stores its gene
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS gene template is ItemGeneTemplate
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS genome survives saving
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes apiary
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes beescoop
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes genesample-blank
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes genetemplate
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes imprinter
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes industrialapiary
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes machinecasing
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes mutagen
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes mutatron
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes replicator
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes sampler
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-automation
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-climate
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-lifespan
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-mutation
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-production
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS hot hive gives arid bees
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imperial default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imperial product beegenetics:royaljelly exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imperial product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinted drone has pure fastest speed
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter block entity is BlockEntityImprinter
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter dialog shows every slot
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter dialog slot 0 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter dialog slot 1 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter dialog slot 2 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter has the MPConsumer behaviour
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter is BlockBeeMachine (mechanical power block)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter keeps the sample and does one bee at a time
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter runs with a sample
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter runs with a template
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinter takes power from above and below only
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS imprinting a species gene turns the drone into that species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrial apiary has a power consumer
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrial apiary without an axle has no power
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrial apiary without power waits
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary block entity is BlockEntityIndustrialApiary
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog shows every slot
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 0 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 1 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 10 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 11 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 12 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 13 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 14 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 2 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 3 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 4 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 5 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 6 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 7 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 8 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 9 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary has the MPConsumer behaviour
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary is BlockBeeMachine (mechanical power block)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrialapiary takes power from above and below only
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrious default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrious product game:beeswax exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS industrious product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-apiary' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-imprinter' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-industrialapiary' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-mutatron' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-replicator' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-sampler' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS machinecasing registered
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mating uses one drone
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS meadow default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS meadow product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mild hive gives forest or meadow bees
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutagen registered
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation arid+common->cultivated uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation common+cultivated->diligent uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation common+cultivated->noble uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation cultivated+diligent->industrious uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation forest+common->cultivated uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation forest+meadow->common uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation forest+tundra->common uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation imperial+industrious->temporal uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation meadow+arid->common uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation meadow+common->cultivated uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation noble+industrious->imperial uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutation tundra+common->cultivated uses known species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutations work in either order
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron block entity is BlockEntityMutatron
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron dialog shows every slot
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron dialog slot 0 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron dialog slot 1 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron dialog slot 2 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron dialog slot 3 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron has a power consumer
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron has the MPConsumer behaviour
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron is BlockBeeMachine (mechanical power block)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron makes a common queen mated with a common drone
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron runs the job
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron takes power from above and below only
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron used the princess, the drone and one mutagen
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron waits while its output is full
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS mutatron without power says so
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS natural forest x meadow mutation rate is near 15%
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS no cycles pass while the climate is wrong
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS noble default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS noble product beegenetics:royaljelly exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS noble product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS offspring take one allele from each parent (mutation off)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS old queen dies and leaves one princess and her fertility's drones (2)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS placed apiary has its block entity
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS placed imprinter has its block entity
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS placed industrialapiary has its block entity
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS placed mutatron has its block entity
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS placed replicator has its block entity
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS placed sampler has its block entity
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS princess and drone mate into a queen
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS princess without drone waits for a drone
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS queen lifespan comes from her lifespan gene (short = 5)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS queen remembers her mate
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS queen stops when it is too cold
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS queen stops when it is too hot
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator block entity is BlockEntityReplicator
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator dialog shows every slot
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator dialog slot 0 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator dialog slot 1 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator dialog slot 2 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator dialog slot 3 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator grows a noble drone with the template's speed
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator has the MPConsumer behaviour
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator is BlockBeeMachine (mechanical power block)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator refuses a template without a species
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator runs (drone)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator runs (princess)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator takes power from above and below only
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS replicator used mutagen and jelly, kept the template
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS royaljelly registered
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler block entity is BlockEntitySampler
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler dialog shows every slot
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler dialog slot 0 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler dialog slot 1 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler dialog slot 2 exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler has the MPConsumer behaviour
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler is BlockBeeMachine (mechanical power block)
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler makes a sample of one of the bee's genes
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler runs the job
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler takes power from above and below only
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS sampler used the bee and one blank
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS scoop catches from a populated skep
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS scoop catches from a wild beehive
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS scoop ignores empty skeps
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-bee' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-blanksample' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-drone' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-jelly' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-mutagen' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-output' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-princess' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-products' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-queen' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-template' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-upgrades' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species codes are unique
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-arid' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-common' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-cultivated' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-diligent' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-forest' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-imperial' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-industrious' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-meadow' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-noble' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-temporal' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-tundra' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-full' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-idle' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needbee' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needblank' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needdrone' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needmutagen' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needprincess' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needtemplate' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nodrone' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nomutation' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nopower' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-noqueen' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nospecies' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-toocold' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-toohot' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-working' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS temporal default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS temporal product game:gear-rusty exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS temporal product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:blockhelp-open' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:handbook-guide-text' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:handbook-guide-title' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-age' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-climate' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-gene-mixed' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-gene-pure' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-genes' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-mate' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-notconnected' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-power' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-progress' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-template-empty' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-template-nospecies' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:name-genesample' translated
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS the dead queen's slot is free
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS the young carry forest and meadow genes
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS tundra default genome is valid and pure
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS tundra product game:honeycomb exists
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS two cycles age the queen by two
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS two lifespan upgrades: short (5) becomes 3 cycles
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS two recessive species: allele A shows
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS unknown alleles fall back to the species defaults
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS upgrade slots refuse bees
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS upgrade-automation registered and recognised
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS upgrade-climate registered and recognised
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS upgrade-lifespan registered and recognised
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS upgrade-mutation registered and recognised
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS upgrade-production registered and recognised
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS upgrades are counted and capped
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS vanilla populated skep found
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS vanilla wild beehive found
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS wild hive is used up
+8.12.2026 23:06:36 [Server Notification] [beegenetics] [selftest] PASS with royal jelly it grows a princess

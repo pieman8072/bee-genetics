@@ -1,0 +1,66 @@
+
+OK  assets/beegenetics/itemtypes/royaljelly.json: 1 variants expand
+OK  assets/beegenetics/itemtypes/upgrade.json: 5 variants expand
+OK  assets/beegenetics/itemtypes/beescoop.json: 1 variants expand
+OK  assets/beegenetics/itemtypes/bee.json: 33 variants expand
+OK  assets/beegenetics/itemtypes/machinecasing.json: 1 variants expand
+OK  assets/beegenetics/itemtypes/genetemplate.json: 1 variants expand
+OK  assets/beegenetics/itemtypes/mutagen.json: 1 variants expand
+OK  assets/beegenetics/itemtypes/genesample.json: 2 variants expand
+OK  assets/beegenetics/blocktypes/apiary.json: 1 variants expand
+OK  assets/beegenetics/blocktypes/sampler.json: 1 variants expand
+OK  assets/beegenetics/blocktypes/mutatron.json: 1 variants expand
+OK  assets/beegenetics/blocktypes/replicator.json: 1 variants expand
+OK  assets/beegenetics/blocktypes/imprinter.json: 1 variants expand
+OK  assets/beegenetics/blocktypes/industrialapiary.json: 1 variants expand
+OK  13 lang keys used in C# are translated
+OK  assets/beegenetics/itemtypes/royaljelly.json: handbook extraSections keys translated
+OK  assets/beegenetics/itemtypes/upgrade.json: handbook extraSections keys translated
+OK  assets/beegenetics/itemtypes/beescoop.json: handbook extraSections keys translated
+OK  assets/beegenetics/itemtypes/bee.json: handbook extraSections keys translated
+OK  assets/beegenetics/itemtypes/machinecasing.json: handbook extraSections keys translated
+OK  assets/beegenetics/itemtypes/genetemplate.json: handbook extraSections keys translated
+OK  assets/beegenetics/itemtypes/mutagen.json: handbook extraSections keys translated
+OK  assets/beegenetics/itemtypes/genesample.json: handbook extraSections keys translated
+OK  assets/beegenetics/blocktypes/apiary.json: handbook extraSections keys translated
+OK  assets/beegenetics/blocktypes/sampler.json: handbook extraSections keys translated
+OK  assets/beegenetics/blocktypes/mutatron.json: handbook extraSections keys translated
+OK  assets/beegenetics/blocktypes/replicator.json: handbook extraSections keys translated
+OK  assets/beegenetics/blocktypes/imprinter.json: handbook extraSections keys translated
+OK  assets/beegenetics/blocktypes/industrialapiary.json: handbook extraSections keys translated
+OK  assets/beegenetics/recipes/grid/beegenetics.json[0]: game:flaxfibers -> vanilla 'flaxfibers' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[0]: game:stick -> vanilla 'stick' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[1]: game:plank-* -> vanilla 'plank' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[1]: game:honeycomb -> vanilla 'honeycomb' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[2]: game:ingot-iron -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[2]: game:gear-rusty -> vanilla 'gear' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[3]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[4]: game:clearquartz -> vanilla 'clearquartz' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[4]: game:honeycomb -> vanilla 'honeycomb' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[5]: game:clearquartz -> vanilla 'clearquartz' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[5]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[6]: game:gear-rusty -> vanilla 'gear' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[6]: game:clearquartz -> vanilla 'clearquartz' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[6]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[7]: game:gear-rusty -> vanilla 'gear' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[7]: game:clearquartz -> vanilla 'clearquartz' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[8]: game:clearquartz -> vanilla 'clearquartz' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[8]: game:honeycomb -> vanilla 'honeycomb' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[8]: game:resin -> vanilla 'resin' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[9]: game:clearquartz -> vanilla 'clearquartz' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[9]: game:beeswax -> vanilla 'beeswax' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[10]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[10]: game:clearquartz -> vanilla 'clearquartz' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[10]: game:beeswax -> vanilla 'beeswax' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[12]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[12]: game:honeycomb -> vanilla 'honeycomb' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[13]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[13]: game:beeswax -> vanilla 'beeswax' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[14]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[15]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[15]: game:ingot-iron -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[16]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/beegenetics/recipes/grid/beegenetics.json[16]: game:gear-rusty -> vanilla 'gear' exists
+OK  vanilla uses handbook extraSections too (18 files, e.g. assets/survival/itemtypes/resource/charcoal.json)
+
+34 JSON files checked: 0 errors, 0 warnings
