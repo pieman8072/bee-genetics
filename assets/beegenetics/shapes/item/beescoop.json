@@ -1,0 +1,217 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "stick": "beegenetics:item/stick",
+    "net": "beegenetics:item/net"
+  },
+  "elements": [
+    {
+      "name": "Handle",
+      "from": [
+        7.5,
+        0.0,
+        7.5
+      ],
+      "to": [
+        8.5,
+        10.0,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stick",
+          "uv": [
+            7.5,
+            6.0,
+            8.5,
+            16.0
+          ]
+        },
+        "south": {
+          "texture": "#stick",
+          "uv": [
+            7.5,
+            6.0,
+            8.5,
+            16.0
+          ]
+        },
+        "east": {
+          "texture": "#stick",
+          "uv": [
+            7.5,
+            6.0,
+            8.5,
+            16.0
+          ]
+        },
+        "west": {
+          "texture": "#stick",
+          "uv": [
+            7.5,
+            6.0,
+            8.5,
+            16.0
+          ]
+        },
+        "up": {
+          "texture": "#stick",
+          "uv": [
+            7.5,
+            7.5,
+            8.5,
+            8.5
+          ]
+        },
+        "down": {
+          "texture": "#stick",
+          "uv": [
+            7.5,
+            7.5,
+            8.5,
+            8.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Rim",
+      "from": [
+        5.0,
+        10.0,
+        5.0
+      ],
+      "to": [
+        11.0,
+        11.0,
+        11.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stick",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            6.0
+          ]
+        },
+        "south": {
+          "texture": "#stick",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            6.0
+          ]
+        },
+        "east": {
+          "texture": "#stick",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            6.0
+          ]
+        },
+        "west": {
+          "texture": "#stick",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            6.0
+          ]
+        },
+        "up": {
+          "texture": "#stick",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            11.0
+          ]
+        },
+        "down": {
+          "texture": "#stick",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            11.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "Net",
+      "from": [
+        5.5,
+        11.0,
+        5.5
+      ],
+      "to": [
+        10.5,
+        15.0,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#net",
+          "uv": [
+            5.5,
+            1.0,
+            10.5,
+            5.0
+          ]
+        },
+        "south": {
+          "texture": "#net",
+          "uv": [
+            5.5,
+            1.0,
+            10.5,
+            5.0
+          ]
+        },
+        "east": {
+          "texture": "#net",
+          "uv": [
+            5.5,
+            1.0,
+            10.5,
+            5.0
+          ]
+        },
+        "west": {
+          "texture": "#net",
+          "uv": [
+            5.5,
+            1.0,
+            10.5,
+            5.0
+          ]
+        },
+        "up": {
+          "texture": "#net",
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ]
+        },
+        "down": {
+          "texture": "#net",
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ]
+        }
+      }
+    }
+  ]
+}

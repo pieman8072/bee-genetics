@@ -1,0 +1,148 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "jelly": "beegenetics:item/jelly",
+    "cork": "beegenetics:item/cork"
+  },
+  "elements": [
+    {
+      "name": "Jar",
+      "from": [
+        5.0,
+        0.0,
+        5.0
+      ],
+      "to": [
+        11.0,
+        6.0,
+        11.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#jelly",
+          "uv": [
+            5.0,
+            10.0,
+            11.0,
+            16.0
+          ]
+        },
+        "south": {
+          "texture": "#jelly",
+          "uv": [
+            5.0,
+            10.0,
+            11.0,
+            16.0
+          ]
+        },
+        "east": {
+          "texture": "#jelly",
+          "uv": [
+            5.0,
+            10.0,
+            11.0,
+            16.0
+          ]
+        },
+        "west": {
+          "texture": "#jelly",
+          "uv": [
+            5.0,
+            10.0,
+            11.0,
+            16.0
+          ]
+        },
+        "up": {
+          "texture": "#jelly",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            11.0
+          ]
+        },
+        "down": {
+          "texture": "#jelly",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            11.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "Lid",
+      "from": [
+        5.5,
+        6.0,
+        5.5
+      ],
+      "to": [
+        10.5,
+        7.0,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cork",
+          "uv": [
+            5.5,
+            9.0,
+            10.5,
+            10.0
+          ]
+        },
+        "south": {
+          "texture": "#cork",
+          "uv": [
+            5.5,
+            9.0,
+            10.5,
+            10.0
+          ]
+        },
+        "east": {
+          "texture": "#cork",
+          "uv": [
+            5.5,
+            9.0,
+            10.5,
+            10.0
+          ]
+        },
+        "west": {
+          "texture": "#cork",
+          "uv": [
+            5.5,
+            9.0,
+            10.5,
+            10.0
+          ]
+        },
+        "up": {
+          "texture": "#cork",
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ]
+        },
+        "down": {
+          "texture": "#cork",
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ]
+        }
+      }
+    }
+  ]
+}

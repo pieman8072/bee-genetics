@@ -1,0 +1,113 @@
+{
+  "code": "upgrade",
+  "variantgroups": [
+    {
+      "code": "kind",
+      "states": [
+        "production",
+        "lifespan",
+        "mutation",
+        "climate",
+        "automation"
+      ]
+    }
+  ],
+  "maxstacksize": 8,
+  "shapeByType": {
+    "*-production": {
+      "base": "beegenetics:item/upgrade-production"
+    },
+    "*-lifespan": {
+      "base": "beegenetics:item/upgrade-lifespan"
+    },
+    "*-mutation": {
+      "base": "beegenetics:item/upgrade-mutation"
+    },
+    "*-climate": {
+      "base": "beegenetics:item/upgrade-climate"
+    },
+    "*-automation": {
+      "base": "beegenetics:item/upgrade-automation"
+    }
+  },
+  "creativeinventory": {
+    "general": [
+      "*"
+    ],
+    "beegenetics": [
+      "*"
+    ]
+  },
+  "attributes": {
+    "handbook": {
+      "extraSections": [
+        {
+          "title": "beegenetics:handbook-guide-title",
+          "text": "beegenetics:handbook-guide-text"
+        }
+      ]
+    }
+  },
+  "guiTransform": {
+    "translation": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "rotation": {
+      "x": -22,
+      "y": -45,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.3,
+      "z": 0.5
+    },
+    "scale": 2.4
+  },
+  "groundTransform": {
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 2.5
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.75,
+      "y": -0.2,
+      "z": -0.6
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 0.8
+  },
+  "fpHandTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0.2,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": -30,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.2,
+      "z": 0.5
+    },
+    "scale": 2.2
+  }
+}

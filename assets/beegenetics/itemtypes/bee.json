@@ -1,0 +1,183 @@
+{
+  "code": "bee",
+  "class": "beegenetics.Bee",
+  "variantgroups": [
+    {
+      "code": "type",
+      "states": [
+        "princess",
+        "drone",
+        "queen"
+      ]
+    },
+    {
+      "code": "species",
+      "states": [
+        "forest",
+        "meadow",
+        "tundra",
+        "arid",
+        "common",
+        "cultivated",
+        "noble",
+        "diligent",
+        "industrious",
+        "imperial",
+        "temporal"
+      ]
+    }
+  ],
+  "maxstacksizeByType": {
+    "*-drone-*": 16,
+    "*": 1
+  },
+  "shapeByType": {
+    "*-princess-*": {
+      "base": "beegenetics:item/bee-princess"
+    },
+    "*-drone-*": {
+      "base": "beegenetics:item/bee-drone"
+    },
+    "*-queen-*": {
+      "base": "beegenetics:item/bee-queen"
+    }
+  },
+  "texturesByType": {
+    "*-forest": {
+      "body": {
+        "base": "beegenetics:item/bee-forest"
+      }
+    },
+    "*-meadow": {
+      "body": {
+        "base": "beegenetics:item/bee-meadow"
+      }
+    },
+    "*-tundra": {
+      "body": {
+        "base": "beegenetics:item/bee-tundra"
+      }
+    },
+    "*-arid": {
+      "body": {
+        "base": "beegenetics:item/bee-arid"
+      }
+    },
+    "*-common": {
+      "body": {
+        "base": "beegenetics:item/bee-common"
+      }
+    },
+    "*-cultivated": {
+      "body": {
+        "base": "beegenetics:item/bee-cultivated"
+      }
+    },
+    "*-noble": {
+      "body": {
+        "base": "beegenetics:item/bee-noble"
+      }
+    },
+    "*-diligent": {
+      "body": {
+        "base": "beegenetics:item/bee-diligent"
+      }
+    },
+    "*-industrious": {
+      "body": {
+        "base": "beegenetics:item/bee-industrious"
+      }
+    },
+    "*-imperial": {
+      "body": {
+        "base": "beegenetics:item/bee-imperial"
+      }
+    },
+    "*-temporal": {
+      "body": {
+        "base": "beegenetics:item/bee-temporal"
+      }
+    }
+  },
+  "creativeinventory": {
+    "general": [
+      "bee-princess-*",
+      "bee-drone-*"
+    ],
+    "beegenetics": [
+      "*"
+    ]
+  },
+  "attributes": {
+    "handbook": {
+      "extraSections": [
+        {
+          "title": "beegenetics:handbook-guide-title",
+          "text": "beegenetics:handbook-guide-text"
+        }
+      ]
+    }
+  },
+  "guiTransform": {
+    "translation": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "rotation": {
+      "x": -22,
+      "y": -45,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.3,
+      "z": 0.5
+    },
+    "scale": 2.4
+  },
+  "groundTransform": {
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 2.5
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.75,
+      "y": -0.2,
+      "z": -0.6
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 0.8
+  },
+  "fpHandTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0.2,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": -30,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.2,
+      "z": 0.5
+    },
+    "scale": 2.2
+  }
+}

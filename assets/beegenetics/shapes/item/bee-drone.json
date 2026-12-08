@@ -1,0 +1,287 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "body": "beegenetics:item/bee-forest",
+    "head": "beegenetics:item/beehead",
+    "wing": "beegenetics:item/wing"
+  },
+  "elements": [
+    {
+      "name": "Body",
+      "from": [
+        6.0,
+        3.0,
+        5.0
+      ],
+      "to": [
+        10.0,
+        7.0,
+        11.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#body",
+          "uv": [
+            6.0,
+            9.0,
+            10.0,
+            13.0
+          ]
+        },
+        "south": {
+          "texture": "#body",
+          "uv": [
+            6.0,
+            9.0,
+            10.0,
+            13.0
+          ]
+        },
+        "east": {
+          "texture": "#body",
+          "uv": [
+            5.0,
+            9.0,
+            11.0,
+            13.0
+          ]
+        },
+        "west": {
+          "texture": "#body",
+          "uv": [
+            5.0,
+            9.0,
+            11.0,
+            13.0
+          ]
+        },
+        "up": {
+          "texture": "#body",
+          "uv": [
+            6.0,
+            5.0,
+            10.0,
+            11.0
+          ]
+        },
+        "down": {
+          "texture": "#body",
+          "uv": [
+            6.0,
+            5.0,
+            10.0,
+            11.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "Head",
+      "from": [
+        6.0,
+        3.5,
+        2.0
+      ],
+      "to": [
+        10.0,
+        7.5,
+        5.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#head",
+          "uv": [
+            6.0,
+            8.5,
+            10.0,
+            12.5
+          ]
+        },
+        "south": {
+          "texture": "#head",
+          "uv": [
+            6.0,
+            8.5,
+            10.0,
+            12.5
+          ]
+        },
+        "east": {
+          "texture": "#head",
+          "uv": [
+            11.0,
+            8.5,
+            14.0,
+            12.5
+          ]
+        },
+        "west": {
+          "texture": "#head",
+          "uv": [
+            2.0,
+            8.5,
+            5.0,
+            12.5
+          ]
+        },
+        "up": {
+          "texture": "#head",
+          "uv": [
+            6.0,
+            2.0,
+            10.0,
+            5.0
+          ]
+        },
+        "down": {
+          "texture": "#head",
+          "uv": [
+            6.0,
+            11.0,
+            10.0,
+            14.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "WingL",
+      "from": [
+        9.5,
+        7.0,
+        5.0
+      ],
+      "to": [
+        13.0,
+        7.3,
+        10.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wing",
+          "uv": [
+            3.0,
+            8.7,
+            6.5,
+            9.2
+          ]
+        },
+        "south": {
+          "texture": "#wing",
+          "uv": [
+            9.5,
+            8.7,
+            13.0,
+            9.2
+          ]
+        },
+        "east": {
+          "texture": "#wing",
+          "uv": [
+            6.0,
+            8.7,
+            11.0,
+            9.2
+          ]
+        },
+        "west": {
+          "texture": "#wing",
+          "uv": [
+            5.0,
+            8.7,
+            10.0,
+            9.2
+          ]
+        },
+        "up": {
+          "texture": "#wing",
+          "uv": [
+            9.5,
+            5.0,
+            13.0,
+            10.0
+          ]
+        },
+        "down": {
+          "texture": "#wing",
+          "uv": [
+            9.5,
+            6.0,
+            13.0,
+            11.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "WingR",
+      "from": [
+        3.0,
+        7.0,
+        5.0
+      ],
+      "to": [
+        6.5,
+        7.3,
+        10.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wing",
+          "uv": [
+            9.5,
+            8.7,
+            13.0,
+            9.2
+          ]
+        },
+        "south": {
+          "texture": "#wing",
+          "uv": [
+            3.0,
+            8.7,
+            6.5,
+            9.2
+          ]
+        },
+        "east": {
+          "texture": "#wing",
+          "uv": [
+            6.0,
+            8.7,
+            11.0,
+            9.2
+          ]
+        },
+        "west": {
+          "texture": "#wing",
+          "uv": [
+            5.0,
+            8.7,
+            10.0,
+            9.2
+          ]
+        },
+        "up": {
+          "texture": "#wing",
+          "uv": [
+            3.0,
+            5.0,
+            6.5,
+            10.0
+          ]
+        },
+        "down": {
+          "texture": "#wing",
+          "uv": [
+            3.0,
+            6.0,
+            6.5,
+            11.0
+          ]
+        }
+      }
+    }
+  ]
+}

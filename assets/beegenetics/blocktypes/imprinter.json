@@ -1,0 +1,75 @@
+{
+  "code": "imprinter",
+  "class": "beegenetics.Machine",
+  "entityClass": "beegenetics.Imprinter",
+  "entityBehaviors": [
+    {
+      "name": "MPConsumer",
+      "properties": {
+        "resistance": 0.2
+      }
+    }
+  ],
+  "shape": {
+    "base": "beegenetics:block/machine"
+  },
+  "textures": {
+    "front": {
+      "base": "beegenetics:block/front-imprinter"
+    },
+    "side": {
+      "base": "beegenetics:block/machine-side"
+    },
+    "top": {
+      "base": "beegenetics:block/machine-top"
+    }
+  },
+  "creativeinventory": {
+    "general": [
+      "*"
+    ],
+    "beegenetics": [
+      "*"
+    ]
+  },
+  "attributes": {
+    "handbook": {
+      "extraSections": [
+        {
+          "title": "beegenetics:handbook-guide-title",
+          "text": "beegenetics:handbook-guide-text"
+        }
+      ]
+    }
+  },
+  "blockmaterial": "Metal",
+  "sounds": {
+    "place": "game:block/anvil",
+    "break": "game:block/anvil",
+    "hit": "game:block/anvil"
+  },
+  "drawtype": "json",
+  "sideopaque": {
+    "all": true
+  },
+  "sidesolid": {
+    "all": true
+  },
+  "resistance": 2,
+  "heldTpIdleAnimation": "holdbothhandslarge",
+  "heldRightReadyAnimation": "heldblockready",
+  "heldTpUseAnimation": "twohandplaceblock",
+  "tpHandTransform": {
+    "translation": {
+      "x": -1.23,
+      "y": -0.91,
+      "z": -0.8
+    },
+    "rotation": {
+      "x": -2,
+      "y": 25,
+      "z": -78
+    },
+    "scale": 0.4
+  }
+}

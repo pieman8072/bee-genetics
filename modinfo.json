@@ -1,0 +1,15 @@
+{
+  "type": "code",
+  "modid": "beegenetics",
+  "name": "Bee Genetics",
+  "description": "Breed bees with real genes, then mutate, sample, imprint and copy them with powered gene machines.",
+  "version": "1.0.0",
+  "authors": [
+    "pieman8072"
+  ],
+  "side": "Universal",
+  "website": "https://github.com/pieman8072/bee-genetics",
+  "dependencies": {
+    "game": "1.22.0"
+  }
+}

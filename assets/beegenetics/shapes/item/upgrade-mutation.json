@@ -1,0 +1,79 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "chip": "beegenetics:item/upgrade-mutation",
+    "copper": "beegenetics:item/copper"
+  },
+  "elements": [
+    {
+      "name": "Chip",
+      "from": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "to": [
+        12.0,
+        1.5,
+        13.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#copper",
+          "uv": [
+            4.0,
+            14.5,
+            12.0,
+            16.0
+          ]
+        },
+        "south": {
+          "texture": "#copper",
+          "uv": [
+            4.0,
+            14.5,
+            12.0,
+            16.0
+          ]
+        },
+        "east": {
+          "texture": "#copper",
+          "uv": [
+            3.0,
+            14.5,
+            13.0,
+            16.0
+          ]
+        },
+        "west": {
+          "texture": "#copper",
+          "uv": [
+            3.0,
+            14.5,
+            13.0,
+            16.0
+          ]
+        },
+        "up": {
+          "texture": "#chip",
+          "uv": [
+            4.0,
+            3.0,
+            12.0,
+            13.0
+          ]
+        },
+        "down": {
+          "texture": "#copper",
+          "uv": [
+            4.0,
+            3.0,
+            12.0,
+            13.0
+          ]
+        }
+      }
+    }
+  ]
+}
