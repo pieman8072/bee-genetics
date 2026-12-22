@@ -1,0 +1,8 @@
+== Bee Genetics 1.0.0 ==
+• Log deep scan: Bee Genetics wrote 3 kind(s) of ordinary line(s) that sound like trouble (3 line(s))
+  [beegenetics] [selftest] PASS unknown alleles fall back to the species defaults
+  [beegenetics] [selftest] PASS no cycles pass while the climate is wrong
+  [beegenetics] [selftest] PASS forest + forest can't mutate
+  The mod didn't mark these as errors, so they may be nothing: a setting it filled in by itself, something it skipped on purpose. They are worth a look when the mod misbehaves.
+  Log deep scan: Bee Genetics (/doctor deepscan beegenetics)
+Everything about Bee Genetics (/doctor mod beegenetics)
