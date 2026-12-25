@@ -178,6 +178,13 @@ namespace BeeGenetics
             int guard = 0;
             while (cycleProgress >= 1f && guard++ < 64)
             {
+                if (!HasFreeOutputSlot())
+                {
+                    // filled up while catching up after being unloaded: wait, instead of throwing things on the ground
+                    Status = "status-full";
+                    cycleProgress = 1f;
+                    break;
+                }
                 cycleProgress -= 1f;
                 if (!DoCycle())
                 {
@@ -185,7 +192,7 @@ namespace BeeGenetics
                     break;
                 }
             }
-            Progress = cycleProgress;
+            Progress = Math.Min(1f, cycleProgress);
         }
 
         /// <summary>Queen lifespan in cycles after lifespan upgrades.</summary>
@@ -204,6 +211,13 @@ namespace BeeGenetics
             BeeSpecies species = BeeSpecies.Get(g.Species);
             Random rnd = Api.World.Rand;
 
+            // On her last cycle the young go in before the products, so the new princess gets the last free slot.
+            int age = ItemBee.GetAge(q) + 1;
+            ItemBee.SetAge(q, age);
+            slot.MarkDirty();
+            bool dies = age >= EffectiveLifespan(q);
+            if (dies) Die(q);
+
             float mult = Alleles.SpeedMultiplier(g.Active(Chromosome.Speed))
                          * (1f + BeeGeneticsModSystem.Config.ProductionUpgradeBonus * Upgrades("production"))
                          * BeeGeneticsModSystem.Config.ProductionMultiplier;
@@ -216,13 +230,7 @@ namespace BeeGenetics
                 if (item != null) AddOutput(new ItemStack(item, n));
             }
 
-            int age = ItemBee.GetAge(q) + 1;
-            ItemBee.SetAge(q, age);
-            slot.MarkDirty();
-            if (age < EffectiveLifespan(q)) return true;
-
-            Die(q);
-            return false;
+            return !dies;
         }
 
         private void Die(ItemStack queen)

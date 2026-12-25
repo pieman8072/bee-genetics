@@ -412,6 +412,37 @@ namespace BeeGenetics
                 Add("INFO apiary products after one queen: " + string.Join(", ", outs.Where(s => !ItemBee.IsBee(s)).Select(s => s.StackSize + "x" + s.Collectible.Code.Path)));
                 Check("the dead queen's slot is free", apiary.Inventory[0].Empty || ItemBee.IsBee(apiary.Inventory[0].Itemstack, ItemBee.Queen), "");
 
+                // one free slot left when the queen dies: the princess gets it, whatever the queen makes that cycle
+                Item filler = GetItem("royaljelly");
+                bool princessKept = true;
+                float normalYield = cfg.ProductionMultiplier;
+                cfg.ProductionMultiplier = 20f; // products every cycle
+                for (int round = 0; round < 10; round++)
+                {
+                    for (int i = 0; i < BlockEntityApiary.OutputCount; i++)
+                    {
+                        apiary.Inventory[BlockEntityApiary.FirstOutput + i].Itemstack = i == 0 ? null : new ItemStack(filler, filler.MaxStackSize);
+                    }
+                    Genome old = Genome.ForSpecies("forest");
+                    ItemStack last = ItemBee.Create(World, ItemBee.Queen, old, old);
+                    ItemBee.SetAge(last, ItemBee.Lifespan(last) - 1);
+                    apiary.Inventory[BlockEntityApiary.QueenSlot].Itemstack = last;
+                    apiary.Inventory[BlockEntityApiary.DroneSlot].Itemstack = null;
+                    apiary.DoCycle();
+                    princessKept &= Outputs(apiary).Any(s => ItemBee.IsBee(s, ItemBee.Princess));
+                }
+                Check("with one free slot the new princess stays in the apiary", princessKept, "dropped on the ground");
+                for (int i = 0; i < BlockEntityApiary.OutputCount; i++)
+                {
+                    apiary.Inventory[BlockEntityApiary.FirstOutput + i].Itemstack = i == 0 ? null : new ItemStack(filler, filler.MaxStackSize);
+                }
+                Genome young = Genome.ForSpecies("forest");
+                apiary.Inventory[BlockEntityApiary.QueenSlot].Itemstack = ItemBee.Create(World, ItemBee.Queen, young, young);
+                apiary.Step(cfg.ApiaryCycleHours * 4, 14);
+                ItemStack waiting = apiary.Inventory[BlockEntityApiary.QueenSlot].Itemstack;
+                Check("an apiary that fills up while catching up waits", apiary.Status == "status-full" && ItemBee.GetAge(waiting) == 1, $"{apiary.Status}, age {ItemBee.GetAge(waiting)}");
+                cfg.ProductionMultiplier = normalYield;
+
                 var tree = new TreeAttribute();
                 apiary.ToTreeAttributes(tree);
                 Check("apiary saves its inventory", tree.HasAttribute("inventory"), "no inventory attribute");

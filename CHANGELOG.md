@@ -2,6 +2,12 @@
 
 All notable changes to Bee Genetics are listed here (newest first).
 
+## [1.0.1] - 2026-12-26
+### Fixed
+- **A new princess no longer ends up on the ground when the apiary is nearly full.** She takes the last free slot before the old queen's final products do.
+- An apiary that fills up while catching up (after nobody was near it) now waits, instead of throwing the rest on the ground.
+- A typing mistake in `ModConfig/beegenetics.json` no longer makes the mod overwrite the whole file with the defaults.
+
 ## [1.0.0] - 2026-12-09
 ### Added
 - **Bees with genes.** Princesses, drones and queens of 11 species, each carrying two copies of five genes: species, speed, lifespan, fertility and temperature tolerance. Hold a bee to read its genes.
