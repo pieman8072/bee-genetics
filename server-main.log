@@ -1,0 +1,579 @@
+25.12.2026 14:16:18 [Notification] Server logger started.
+25.12.2026 14:16:18 [Notification] Game Version: v1.22.8 (Stable)
+25.12.2026 14:16:19 [Notification] C# Framework: .net 10.0.16
+25.12.2026 14:16:19 [Notification] Zstd Version: 1.5.7
+25.12.2026 14:16:19 [Notification] Operating System: Linux (Ubuntu 26.04.1 LTS) [Kernel 7.0.0.1024]
+25.12.2026 14:16:19 [Notification] CPU Cores: 4
+25.12.2026 14:16:19 [Notification] CPU: INTEL(R) XEON(R) PLATINUM 8573C
+25.12.2026 14:16:19 [Notification] Available RAM: 15982 MB
+25.12.2026 14:16:19 [Event] It begins...
+25.12.2026 14:16:19 [Event] Launching server...
+25.12.2026 14:16:19 [Event] It senses...
+25.12.2026 14:16:19 [Event] Server v1.22.8, network v1.22.6, api v1.22.0
+25.12.2026 14:16:19 [Notification] Entering runphase Initialization
+25.12.2026 14:16:19 [Event] Loading configuration...
+25.12.2026 14:16:19 [Notification] Entering runphase Configuration
+25.12.2026 14:16:19 [Notification] serverconfig.json not found, creating new one
+25.12.2026 14:16:20 [Notification] Loading savegame
+25.12.2026 14:16:20 [Notification] Create new save game data. Playstyle: surviveandbuild
+25.12.2026 14:16:20 [Notification] Savegame /tmp/tmp.WYW5tl9jfC/data/Saves/default.vcdbs loaded
+25.12.2026 14:16:20 [Notification] World size = 1024000 256 1024000
+25.12.2026 14:16:20 [Notification] Start discovering assets
+25.12.2026 14:16:20 [Notification] Found 2 base assets in category blocktypes
+25.12.2026 14:16:20 [Notification] Found 0 base assets in category itemtypes
+25.12.2026 14:16:20 [Notification] Found 35 base assets in category lang
+25.12.2026 14:16:20 [Notification] Found 0 base assets in category patches
+25.12.2026 14:16:20 [Notification] Found 24 base assets in category config
+25.12.2026 14:16:20 [Notification] Found 0 base assets in category worldproperties
+25.12.2026 14:16:20 [Notification] Found 1 base assets in category sounds
+25.12.2026 14:16:20 [Notification] Found 230 base assets in category shapes
+25.12.2026 14:16:20 [Notification] Found 21 base assets in category textures
+25.12.2026 14:16:20 [Notification] Found 0 base assets in category recipes
+25.12.2026 14:16:20 [Notification] Found 0 base assets in category worldgen
+25.12.2026 14:16:20 [Notification] Found 3 base assets in category entities
+25.12.2026 14:16:20 [Notification] Found 316 base assets in total
+25.12.2026 14:16:20 [Event] Building assets...
+25.12.2026 14:16:20 [Notification] Entering runphase LoadAssets
+25.12.2026 14:16:20 [Notification] Will search the following paths for mods:
+25.12.2026 14:16:20 [Notification]     ~/work/bee-genetics/bee-genetics/vs/Mods
+25.12.2026 14:16:20 [Notification]     /tmp/tmp.WYW5tl9jfC/data/Mods
+25.12.2026 14:16:20 [Notification] Found 5 mods (0 disabled)
+25.12.2026 14:16:20 [Notification] Mods, sorted by dependency: game, beegenetics, vintagedoctor, creative, survival
+25.12.2026 14:16:21 [Notification] Instantiated 150 mod systems from 5 enabled mods
+25.12.2026 14:16:21 [Notification] External Origins in load order: modorigin@~/work/bee-genetics/bee-genetics/vs/assets/creative/, modorigin@~/work/bee-genetics/bee-genetics/vs/assets/survival/, mod@beegenetics_1.0.1.zip, mod@vintagedoctor_1.14.0.zip
+25.12.2026 14:16:21 [Notification] Found 547 external assets in category blocktypes
+25.12.2026 14:16:21 [Notification] Found 323 external assets in category itemtypes
+25.12.2026 14:16:21 [Notification] Found 2 external assets in category lang
+25.12.2026 14:16:21 [Notification] Found 10 external assets in category patches
+25.12.2026 14:16:21 [Notification] Found 129 external assets in category config
+25.12.2026 14:16:21 [Notification] Found 25 external assets in category worldproperties
+25.12.2026 14:16:21 [Notification] Found 1 external assets in category sounds
+25.12.2026 14:16:21 [Notification] Found 6140 external assets in category shapes
+25.12.2026 14:16:21 [Notification] Found 65 external assets in category textures
+25.12.2026 14:16:21 [Notification] Found 420 external assets in category recipes
+25.12.2026 14:16:21 [Notification] Found 1455 external assets in category worldgen
+25.12.2026 14:16:21 [Notification] Found 74 external assets in category entities
+25.12.2026 14:16:21 [Notification] Found 0 external assets in category compatibility
+25.12.2026 14:16:21 [Notification] Reloaded lang file with mod assets
+25.12.2026 14:16:21 [Notification] Compatibility lib: 0 assets added, 0 assets replaced.
+25.12.2026 14:16:21 [Notification] JsonPatch Loader: 14 patches total, successfully applied 14 patches, unmet conditions on 23 patches, no errors
+25.12.2026 14:16:22 [Event] It remembers...
+25.12.2026 14:16:24 [Notification] Loaded 4513 unique items
+25.12.2026 14:16:24 [Event] All that came before...
+25.12.2026 14:16:30 [Notification] Loaded 14095 unique blocks
+25.12.2026 14:16:31 [Notification] Loaded 820 unique entitiess
+25.12.2026 14:16:31 [Notification] BlockLoader: Entities, Blocks and Items loaded
+25.12.2026 14:16:31 [Event] Remapping blocks and items...
+25.12.2026 14:16:31 [Event] 15 cooking recipes loaded
+25.12.2026 14:16:31 [Event] Taste and smell...
+25.12.2026 14:16:31 [Event] 9 metal alloys loaded
+25.12.2026 14:16:31 [Event] Glimmers in the soil...
+25.12.2026 14:16:32 [Event] 1169 grid recipes loaded from 269 files
+25.12.2026 14:16:32 [Event] Grand inventions...
+25.12.2026 14:16:32 [Event] 44 smithing recipes loaded from 43 files
+25.12.2026 14:16:32 [Event] Burning sparks...
+25.12.2026 14:16:32 [Event] 31 clay forming recipes loaded from 31 files
+25.12.2026 14:16:32 [Event] Molded forms...
+25.12.2026 14:16:32 [Event] 12 knapping recipes loaded from 12 files
+25.12.2026 14:16:32 [Event] Simple tools...
+25.12.2026 14:16:32 [Event] 90 barrel recipe recipes loaded from 41 files
+25.12.2026 14:16:32 [Notification] Tags registry was locked.
+25.12.2026 14:16:32 [Notification] Entering runphase AssetsFinalize
+25.12.2026 14:16:32 [Event] Server assets loaded, parsed, registered and finalized
+25.12.2026 14:16:32 [Event] Initialising systems...
+25.12.2026 14:16:32 [Notification] Entering runphase LoadGamePre
+25.12.2026 14:16:32 [Notification] Reloaded 19 weather patterns, 5 wind patterns and 5 weather events
+25.12.2026 14:16:32 [Notification] [beegenetics] SelfTestOnStart is on: the self-test will run once the world is loaded.
+25.12.2026 14:16:32 [Notification] Started 127 systems on Server:
+25.12.2026 14:16:32 [Notification]     Mod 'VSEssentials.dll' (game):
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.Core
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenTerra
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenSnowLayer
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.EntityPartitioning
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ErrorReporter
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenTerraPostProcess
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.ModCompatiblityUtil
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.NoObf.ModJsonPatchLoader
+25.12.2026 14:16:32 [Notification]         FluffyClouds.FluffyCloudsModSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.Systems.ModSystemTfEditFromAttributes
+25.12.2026 14:16:32 [Notification]         Vintagestory.Essentials.PathfindSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.Essentials.PathFindDebug
+25.12.2026 14:16:32 [Notification]         Vintagestory.Essentials.PathfindingAsync
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.JsonExport
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.ModBasicBlocksLoader
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenMaps
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenRockStrataNew
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenHotSprings
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenCreatures
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.ModSystemWorldGenStructures
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemItemRendererOptimizer
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.AiRuntimeConfig
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemSyncHarvestableDropsToClient
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemEmotes
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.LeafBlockDecay
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.POIRegistry
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.RoomRegistry
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.WeatherSystemCommands
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.WeatherSystemServer
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.SystemRemotePlayerTracking
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.WorldMapManager
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenDeposits
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.NoObf.ModRegistryObjectTypeLoader
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.LoadColorMaps
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenCaves
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenStructures
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.WgenCommands
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenBlockLayers
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenPonds
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ClothManager
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenStructuresPosPass
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenVegetationAndPatches
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenRivulets
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenLightSurvival
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.CollectibleBuffDebug
+25.12.2026 14:16:32 [Notification]     Mod 'VSSurvivalMod.dll' (survival):
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemControlPoints
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.SurvivalCoreSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.Systems.StoryLockableDoor
+25.12.2026 14:16:32 [Notification]         Vintagestory.Client.NoObf.StoryGenFailedSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.UpgradeTasks
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.ChiselBlockBulkSetMaterial
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.ModSystemDetailModeSync
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.NpcControl
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.ModSystemTiledDungeons
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemExplosionAffectedStability
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.MyceliumSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModsystemButterflySpawnCondsExtra
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemFishInstaFlee
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemCatchCreature
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.FishingSupportModSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemGliding
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemSnowShoveling
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemSubTongsDurability
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemSwoopDev
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.Timeswitch
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ClutterBookshelfUtil
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ScreenshakeToClientModSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemResoArchiveCommands
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.StoryStructuresSpawnConditions
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemNPCHairStyling
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemSkinnableAdditions
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemVillagerDebug
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemAuction
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemBlockReinforcement
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.Core
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemBoatingSoundAndRatlineStamina
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.CharacterSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.CustomSpawnConditions
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.VariablesModSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModsystemElevator
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ActivityModSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ActivityEditorSystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemFarming
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemCommandHandbook
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemTutorial
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.HeldItemMouseInputHandler
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemCorpseReturnTeleporter
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemNightVision
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.TobiasTeleporter
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModJournal
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.LiquidItemStackRenderer
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemStructureLocator
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModLootRandomizer
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemEntityOwnership
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemRifts
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemRiftWeather
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSleeping
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemSupportBeamPlacer
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.TeleporterManager
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModTemperature
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.SystemTemporalStability
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.TemporalStabilityEffects
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemClimateSpecificTraderTypes
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemWearableStats
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemEditableBook
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.Mechanics.ModSystemWindTurbulence
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.Mechanics.MechanicalPowerMod
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenDungeons
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.GenStoryStructures
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.WgenCommandsExt
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenDevastationLayer
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.RecipeRegistrySystem
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.RecipeLoader
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemFishDepletion
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemWormGrunting
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemFireFromLightning
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemOreMap
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemSnowballs
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.HumanoidOutfits
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.ModSystemDevastationEffects
+25.12.2026 14:16:32 [Notification]         Vintagestory.GameContent.DisableRecipeRegisteringSystem
+25.12.2026 14:16:32 [Notification]     Mod 'VSCreativeMod.dll' (creative):
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.Core
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.WorldEdit.WorldEdit
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenBlockLayersFlat
+25.12.2026 14:16:32 [Notification]         Vintagestory.ServerMods.GenLightCreative
+25.12.2026 14:16:32 [Notification]     Mod 'vintagedoctor_1.14.0.zip' (vintagedoctor):
+25.12.2026 14:16:32 [Notification]         VintageDoctor.VintageDoctorSystem
+25.12.2026 14:16:32 [Notification]     Mod 'beegenetics_1.0.1.zip' (beegenetics):
+25.12.2026 14:16:32 [Notification]         BeeGenetics.BeeGeneticsModSystem
+25.12.2026 14:16:32 [Event] 26 traits loaded from 1 files
+25.12.2026 14:16:32 [Event] 6 classes loaded from 1 files
+25.12.2026 14:16:35 [Notification] Server map set
+25.12.2026 14:16:35 [Event] A world unbroken...
+25.12.2026 14:16:35 [Notification] Entering runphase GameReady
+25.12.2026 14:16:35 [Notification] Entering runphase WorldReady
+25.12.2026 14:16:35 [Event] The center unfolding...
+25.12.2026 14:16:35 [Event] Starting world generators...
+25.12.2026 14:16:39 [Notification] Reloaded 35 tree generators
+25.12.2026 14:16:39 [Event] Loading 7x7x8 spawn chunks...
+25.12.2026 14:16:39 [Event] 0% (49 in queue)
+25.12.2026 14:16:39 [Event] The carved mountains...
+25.12.2026 14:16:39 [Notification] Dungeon with 116 schematics generated
+25.12.2026 14:16:40 [Notification] Dungeon with 120 schematics generated
+25.12.2026 14:16:42 [Event] 0% (49 in queue)
+25.12.2026 14:16:42 [Event] The rolling hills...
+25.12.2026 14:16:43 [Event] 0% (81 in queue)
+25.12.2026 14:16:43 [Event] The sheer cliffs...
+25.12.2026 14:16:45 [Event] 0% (116 in queue)
+25.12.2026 14:16:45 [Event] The endless plains...
+25.12.2026 14:16:47 [Event] 0% (156 in queue)
+25.12.2026 14:16:47 [Event] The winter snows...
+25.12.2026 14:16:48 [Event] 0% (178 in queue)
+25.12.2026 14:16:48 [Event] And scorching deserts...
+25.12.2026 14:16:49 [Event] Begin game ticking...
+25.12.2026 14:16:49 [Event] ... it calls to you
+25.12.2026 14:16:49 [Notification] Entering runphase RunGame
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS forest product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS meadow product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS tundra product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS arid product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS arid product game:resin exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS common product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS cultivated product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS noble product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS noble product beegenetics:royaljelly exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS diligent product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS diligent product game:beeswax exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrious product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrious product game:beeswax exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imperial product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imperial product beegenetics:royaljelly exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS temporal product game:honeycomb exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS temporal product game:gear-rusty exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS all 33 bee items registered
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS blank gene sample is ItemGeneSample
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS filled gene sample is ItemGeneSample
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS gene template is ItemGeneTemplate
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS bee scoop is ItemBeeScoop
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS bee scoop wears out
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutagen registered
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS royaljelly registered
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS machinecasing registered
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS upgrade-production registered and recognised
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS upgrade-lifespan registered and recognised
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS upgrade-mutation registered and recognised
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS upgrade-climate registered and recognised
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS upgrade-automation registered and recognised
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary is BlockApiary
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary block entity is BlockEntityApiary
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary is BlockBeeMachine (mechanical power block)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary block entity is BlockEntityIndustrialApiary
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary has the MPConsumer behaviour
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary takes power from above and below only
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron is BlockBeeMachine (mechanical power block)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron block entity is BlockEntityMutatron
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron has the MPConsumer behaviour
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron takes power from above and below only
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler is BlockBeeMachine (mechanical power block)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler block entity is BlockEntitySampler
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler has the MPConsumer behaviour
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler takes power from above and below only
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter is BlockBeeMachine (mechanical power block)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter block entity is BlockEntityImprinter
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter has the MPConsumer behaviour
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter takes power from above and below only
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator is BlockBeeMachine (mechanical power block)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator block entity is BlockEntityReplicator
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator has the MPConsumer behaviour
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator takes power from above and below only
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS every block and item except filled samples is in the Bee Genetics tab
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS creative tab name 'game:tabname-beegenetics' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes beescoop
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes apiary
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes machinecasing
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes industrialapiary
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes mutatron
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes sampler
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes imprinter
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes replicator
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes mutagen
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes genesample-blank
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes genetemplate
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-production
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-lifespan
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-mutation
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-climate
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS grid recipe makes upgrade-automation
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] INFO 16 distinct outputs from 17 grid recipes
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-forest' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-meadow' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-tundra' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-arid' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-common' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-cultivated' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-noble' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-diligent' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-industrious' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-imperial' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species name 'beegenetics:species-temporal' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-species' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-speed' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-slowest' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-slow' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-normal' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-fast' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-speed-fastest' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-lifespan' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-shortest' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-short' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-normal' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-long' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-lifespan-longest' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-fertility' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-1' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-2' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-3' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-fertility-4' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS chromosome name 'beegenetics:chromosome-tolerance' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-none' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-low' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-medium' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS allele name 'beegenetics:allele-tolerance-high' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-idle' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-working' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nopower' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-full' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-noqueen' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nodrone' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-toocold' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-toohot' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needprincess' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needdrone' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needmutagen' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nomutation' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needbee' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needblank' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-needtemplate' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS status 'beegenetics:status-nospecies' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-apiary' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-queen' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 0 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-drone' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 1 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-products' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 2 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 3 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 4 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 5 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 6 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 7 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 8 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 9 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog slot 10 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary dialog shows every slot
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-industrialapiary' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-queen' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 0 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-drone' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 1 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-products' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 2 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 3 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 4 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 5 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 6 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 7 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 8 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 9 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 10 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-upgrades' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 11 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 12 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 13 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog slot 14 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrialapiary dialog shows every slot
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-mutatron' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-princess' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron dialog slot 0 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-drone' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron dialog slot 1 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-mutagen' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron dialog slot 2 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-output' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron dialog slot 3 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron dialog shows every slot
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-sampler' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-bee' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler dialog slot 0 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-blanksample' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler dialog slot 1 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-output' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler dialog slot 2 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler dialog shows every slot
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-imprinter' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-bee' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter dialog slot 0 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-template' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter dialog slot 1 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-output' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter dialog slot 2 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter dialog shows every slot
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS machine title 'beegenetics:machine-replicator' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-template' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator dialog slot 0 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-mutagen' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator dialog slot 1 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-jelly' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator dialog slot 2 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS slot label 'beegenetics:slot-output' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator dialog slot 3 exists
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator dialog shows every slot
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-genes' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-gene-pure' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-gene-mixed' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-climate' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-mate' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-age' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-template-empty' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-template-nospecies' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-progress' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-power' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-notconnected' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:name-genesample' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:blockhelp-open' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:handbook-guide-title' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS text 'beegenetics:handbook-guide-text' translated
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS forest default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS meadow default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS tundra default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS arid default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS common default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS cultivated default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS noble default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS diligent default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrious default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imperial default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS temporal default genome is valid and pure
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS species codes are unique
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation forest+meadow->common uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation forest+tundra->common uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation meadow+arid->common uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation forest+common->cultivated uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation meadow+common->cultivated uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation tundra+common->cultivated uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation arid+common->cultivated uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation common+cultivated->noble uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation common+cultivated->diligent uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation cultivated+diligent->industrious uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation noble+industrious->imperial uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutation imperial+industrious->temporal uses known species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutations work in either order
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS common + cultivated has two possible results
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS every non-wild species can be bred
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS dominant species (forest) shows over recessive (common), either order
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS dominant species shows when it is allele A too
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS two recessive species: allele A shows
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS dominant speed allele (slow) shows over fastest
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS genome survives saving
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS unknown alleles fall back to the species defaults
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS offspring take one allele from each parent (mutation off)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS forest x meadow mutates into common (forced chance)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS natural forest x meadow mutation rate is near 15%
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS cold hive gives tundra bees
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS hot hive gives arid bees
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mild hive gives forest or meadow bees
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS forest bee works at 14 °C
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS forest bee stops at 40 °C (too hot)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS forest bee stops at -20 °C (too cold)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS extra tolerance (climate upgrades) widens the range
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS ItemBee.Create makes a forest princess
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS bee genome reads back
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS a bee without genes (creative) reads as its species' defaults
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS changing the species changes the item
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS queen remembers her mate
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS queen lifespan comes from her lifespan gene (short = 5)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS drones stack, princesses don't
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS gene sample stores its gene
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS blank sample is blank
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS a filled sample without genes is not usable
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS crafting a template with a sample adds the gene and keeps the old ones
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS vanilla populated skep found
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS vanilla wild beehive found
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS scoop catches from a populated skep
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS emptied skep becomes an empty skep
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS scoop ignores empty skeps
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS scoop catches from a wild beehive
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS wild hive is used up
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS a catch is a princess and two drones of the same wild species
+25.12.2026 14:16:49 [Notification] Starting server threads
+25.12.2026 14:16:49 [Event] Dedicated Server now running on Port 42420 and all ips!
+25.12.2026 14:16:49 [Event] Return again.
+25.12.2026 14:16:49 [Notification] Please be aware that as of 1.20, servers default configurations have changed - servers no longer register themselves to the public servers list and are invite-only (whitelisted) out of the box. If you desire so, you can enable server advertising with '/serverconfig advertise on' and disable the whitelist mode with '/serverconfig whitelistmode off'
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS placed apiary has its block entity
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary needs no power
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS empty apiary asks for bees
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary queen slot refuses drones
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS princess without drone waits for a drone
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS princess and drone mate into a queen
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mating uses one drone
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS queen stops when it is too hot
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS queen stops when it is too cold
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS no cycles pass while the climate is wrong
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS two cycles age the queen by two
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS old queen dies and leaves one princess and her fertility's drones (2)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS the young carry forest and meadow genes
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] INFO apiary products after one queen: 2xhoneycomb
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS the dead queen's slot is free
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS with one free slot the new princess stays in the apiary
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS an apiary that fills up while catching up waits
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS apiary saves its inventory
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS placed industrialapiary has its block entity
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrial apiary has a power consumer
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrial apiary without an axle has no power
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS industrial apiary without power waits
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS upgrades are counted and capped
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS upgrade slots refuse bees
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS two lifespan upgrades: short (5) becomes 3 cycles
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS automation puts the new princess back and mates her again
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS placed mutatron has its block entity
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron has a power consumer
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS empty mutatron asks for a princess
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS forest + forest can't mutate
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS forest + meadow + mutagen is ready
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron without power says so
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron runs the job
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron makes a common queen mated with a common drone
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron used the princess, the drone and one mutagen
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS mutatron waits while its output is full
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS placed sampler has its block entity
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler runs the job
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler makes a sample of one of the bee's genes
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS sampler used the bee and one blank
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS placed imprinter has its block entity
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter runs with a sample
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinted drone has pure fastest speed
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter keeps the sample and does one bee at a time
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinter runs with a template
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS imprinting a species gene turns the drone into that species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS placed replicator has its block entity
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator refuses a template without a species
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator runs (drone)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator grows a noble drone with the template's speed
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator runs (princess)
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS with royal jelly it grows a princess
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] PASS replicator used mutagen and jelly, kept the template
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] INFO temperature at the test site: -4.8 °C
+25.12.2026 14:16:49 [Notification] [beegenetics] [selftest] DONE 323 passed, 0 failed (game 1.22.8)
+25.12.2026 14:16:53 [Notification] [vintagedoctor] Check-up after start-up: nothing wrong (126 ms to read the logs and folders).
+25.12.2026 14:16:59 [Warning] Server overloaded. A tick took 782ms to complete.
