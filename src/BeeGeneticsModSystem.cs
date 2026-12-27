@@ -88,9 +88,12 @@ namespace BeeGenetics
     [HarmonyPatch(typeof(BlockSkep), nameof(BlockSkep.OnBlockInteractStart))]
     public static class PatchSkepInteract
     {
+        /// <summary>Whether the skep leaves a right-click to what the player holds (null = empty hand).</summary>
+        public static bool LeavesClickTo(CollectibleObject held) => held is ItemBeeScoop;
+
         public static bool Prefix(IPlayer byPlayer, ref bool __result)
         {
-            if (byPlayer?.InventoryManager?.ActiveHotbarSlot?.Itemstack?.Collectible is not ItemBeeScoop) return true;
+            if (!LeavesClickTo(byPlayer?.InventoryManager?.ActiveHotbarSlot?.Itemstack?.Collectible)) return true;
             __result = false;
             return false;
         }
