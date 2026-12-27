@@ -1,0 +1,150 @@
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-power' translated
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:info-notconnected' translated
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:name-genesample' translated
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:blockhelp-open' translated
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:handbook-guide-title' translated
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS text 'beegenetics:handbook-guide-text' translated
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS forest default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS meadow default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS tundra default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS arid default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS common default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS cultivated default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS noble default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS diligent default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS industrious default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS imperial default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS temporal default genome is valid and pure
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS species codes are unique
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation forest+meadow->common uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation forest+tundra->common uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation meadow+arid->common uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation forest+common->cultivated uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation meadow+common->cultivated uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation tundra+common->cultivated uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation arid+common->cultivated uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation common+cultivated->noble uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation common+cultivated->diligent uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation cultivated+diligent->industrious uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation noble+industrious->imperial uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutation imperial+industrious->temporal uses known species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutations work in either order
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS common + cultivated has two possible results
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS every non-wild species can be bred
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS dominant species (forest) shows over recessive (common), either order
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS dominant species shows when it is allele A too
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS two recessive species: allele A shows
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS dominant speed allele (slow) shows over fastest
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS genome survives saving
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS unknown alleles fall back to the species defaults
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS offspring take one allele from each parent (mutation off)
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS forest x meadow mutates into common (forced chance)
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS natural forest x meadow mutation rate is near 15%
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS cold hive gives tundra bees
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS hot hive gives arid bees
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mild hive gives forest or meadow bees
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS forest bee works at 14 °C
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS forest bee stops at 40 °C (too hot)
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS forest bee stops at -20 °C (too cold)
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS extra tolerance (climate upgrades) widens the range
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS ItemBee.Create makes a forest princess
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS bee genome reads back
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS a bee without genes (creative) reads as its species' defaults
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS changing the species changes the item
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS queen remembers her mate
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS queen lifespan comes from her lifespan gene (short = 5)
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS drones stack, princesses don't
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS gene sample stores its gene
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS blank sample is blank
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS a filled sample without genes is not usable
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS crafting a template with a sample adds the gene and keeps the old ones
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS vanilla populated skep found
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS vanilla wild beehive found
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS scoop catches from a populated skep
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS emptied skep becomes an empty skep
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS scoop ignores empty skeps
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS scoop catches from a wild beehive
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS wild hive is used up
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS skeps pass a right-click on to the bee scoop
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS a skep leaves the click to the bee scoop
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS a skep is still picked up with an empty hand or another item
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS a catch is a princess and two drones of the same wild species
+27.12.2026 07:13:49 [Server Notification] Starting server threads
+27.12.2026 07:13:49 [Server Event] Dedicated Server now running on Port 42420 and all ips!
+27.12.2026 07:13:49 [Server Notification] Please be aware that as of 1.20, servers default configurations have changed - servers no longer register themselves to the public servers list and are invite-only (whitelisted) out of the box. If you desire so, you can enable server advertising with '/serverconfig advertise on' and disable the whitelist mode with '/serverconfig whitelistmode off'
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS placed apiary has its block entity
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS apiary needs no power
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS empty apiary asks for bees
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS apiary queen slot refuses drones
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS princess without drone waits for a drone
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS princess and drone mate into a queen
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mating uses one drone
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS queen stops when it is too hot
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS queen stops when it is too cold
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS no cycles pass while the climate is wrong
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS two cycles age the queen by two
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS old queen dies and leaves one princess and her fertility's drones (2)
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS the young carry forest and meadow genes
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] INFO apiary products after one queen: 
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS the dead queen's slot is free
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS with one free slot the new princess stays in the apiary
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS an apiary that fills up while catching up waits
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS a dying queen waits when her young and products don't all fit
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS with room for all of it she leaves a princess and two drones in the apiary
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS apiary saves its inventory
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS placed industrialapiary has its block entity
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS industrial apiary has a power consumer
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS industrial apiary without an axle has no power
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS industrial apiary without power waits
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS upgrades are counted and capped
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS upgrade slots refuse bees
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS two lifespan upgrades: short (5) becomes 3 cycles
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS automation puts the new princess back and mates her again
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS placed mutatron has its block entity
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutatron has a power consumer
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS empty mutatron asks for a princess
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS forest + forest can't mutate
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS forest + meadow + mutagen is ready
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutatron without power says so
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutatron runs the job
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutatron makes a common queen mated with a common drone
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutatron used the princess, the drone and one mutagen
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutatron waits while its output is full
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS placed sampler has its block entity
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS sampler runs the job
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS sampler makes a sample of one of the bee's genes
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS sampler used the bee and one blank
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS placed imprinter has its block entity
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS imprinter runs with a sample
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS imprinted drone has pure fastest speed
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS imprinter keeps the sample and does one bee at a time
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS imprinter runs with a template
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS imprinting a species gene turns the drone into that species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS placed replicator has its block entity
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS replicator refuses a template without a species
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS replicator runs (drone)
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS replicator grows a noble drone with the template's speed
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS replicator runs (princess)
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS with royal jelly it grows a princess
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS replicator used mutagen and jelly, kept the template
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS power goes through a stack of three machines
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS industrialapiary stands still while powered
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS industrialapiary keeps the path of its shape
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutatron stands still while powered
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS mutatron keeps the path of its shape
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS sampler stands still while powered
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS sampler keeps the path of its shape
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS a barely turning industrial apiary is no slower than a wooden one
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS on one good windmill the industrial apiary is about twice as fast as a wooden one
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS after catching up, an apiary without power says so
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS an industrial apiary catches up on 24 hours away at the rate it ran at
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS after catching up, an apiary without power says so
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS an industrial apiary from version 1.0.0 still loads
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS without the middle machine the one above it still has power
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS without the middle machine the one below it is cut off
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS putting the middle machine back brings the power back
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] PASS a machine placed between one with power and one without connects both
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] INFO temperature at the test site: -4.3 °C
+27.12.2026 07:13:49 [Server Notification] [beegenetics] [selftest] DONE 345 passed, 0 failed (game 1.22.8)
+27.12.2026 07:13:54 [Server Notification] [vintagedoctor] Check-up after start-up: nothing wrong (60 ms to read the logs and folders).
+27.12.2026 07:13:59 [Server Warning] Server overloaded. A tick took 694ms to complete.
