@@ -2,19 +2,23 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Reflection;
+using HarmonyLib;
 using Vintagestory.API.Common;
 using Vintagestory.API.Config;
 using Vintagestory.API.Datastructures;
 using Vintagestory.API.MathTools;
 using Vintagestory.API.Server;
 using Vintagestory.GameContent;
+using Vintagestory.GameContent.Mechanics;
 
 namespace BeeGenetics
 {
     /// <summary>
     /// Checks the mod against the live game on a real server. Enabled by "SelfTestOnStart" in ModConfig/beegenetics.json
     /// (CI writes it). Writes ModData/beegenetics/selftest.txt with one PASS/FAIL/INFO line per check and a final DONE line.
-    /// GUI and right-clicks need a real player, so machines are driven through the methods their ticks call.
+    /// GUI and right-clicks need a real player, so machines are driven through the methods their ticks call, and the one
+    /// right-click that is checked (the scoop on a skep) uses a stand-in player.
     /// </summary>
     public class SelfTest
     {
@@ -106,8 +110,9 @@ namespace BeeGenetics
                 Block b = GetBlock(code);
                 Check($"{code} is BlockBeeMachine (mechanical power block)", b is BlockBeeMachine, b?.GetType().FullName ?? "missing");
                 CheckEntity(b, be);
-                bool hasMp = b?.BlockEntityBehaviors?.Any(x => x.Name == "MPConsumer") == true;
-                Check($"{code} has the MPConsumer behaviour", hasMp, "missing");
+                bool hasMp = b?.BlockEntityBehaviors?.Any(x => x.Name == BeeGeneticsModSystem.PowerBehavior) == true
+                    && World.ClassRegistry.GetBlockEntityBehaviorClass(BeeGeneticsModSystem.PowerBehavior) == typeof(BEBehaviorBeeMachine);
+                Check($"{code} has the machines' power behaviour", hasMp, "missing");
                 if (b is BlockBeeMachine mb)
                 {
                     BlockPos origin = World.DefaultSpawnPosition.AsBlockPos;
@@ -319,10 +324,54 @@ namespace BeeGenetics
                 Check("scoop catches from a wild beehive", ItemBeeScoop.IsCatchable(hive), hive.Code.ToString());
                 Check("wild hive is used up", ItemBeeScoop.EmptiedBlock(World, hive)?.BlockId == 0, "");
             }
+            if (skep != null) TestScoopClick(skep);
             ItemStack[] caught = ItemBeeScoop.Catch(World, 15, new Random(5));
             Check("a catch is a princess and two drones of the same wild species",
                 caught.Length == 2 && ItemBee.IsBee(caught[0], ItemBee.Princess) && ItemBee.IsBee(caught[1], ItemBee.Drone) && caught[1].StackSize == 2
                 && ItemBee.GetGenome(caught[0]).Species == ItemBee.GetGenome(caught[1]).Species, "");
+        }
+
+        /// <summary>The block gets a right-click before the item does, so the skep has to pass it on to the scoop.</summary>
+        private void TestScoopClick(Block skep)
+        {
+            MethodInfo target = typeof(BlockSkep).GetMethod(nameof(BlockSkep.OnBlockInteractStart));
+            Patches info = target == null ? null : Harmony.GetPatchInfo(target);
+            bool patched = info != null && info.Prefixes.Any(p => p.owner == M);
+            Check("skeps pass a right-click on to the bee scoop", patched, target == null ? "method not found" : "no prefix from " + M);
+            if (!patched) return; // unpatched, the next line would really pick a skep up
+            var sel = new BlockSelection { Position = World.DefaultSpawnPosition.AsBlockPos };
+            Check("a skep isn't picked up with the bee scoop in hand", !skep.OnBlockInteractStart(World, PlayerHolding(GetItem("beescoop")), sel), "the skep took the click");
+            bool result = true;
+            Check("a skep is still picked up with an empty hand or another item",
+                PatchSkepInteract.Prefix(PlayerHolding(null), ref result) && PatchSkepInteract.Prefix(PlayerHolding(GetItem("mutagen")), ref result) && result, "blocked");
+        }
+
+        private static IPlayer PlayerHolding(Item item)
+        {
+            var slot = new DummySlot(item == null ? null : new ItemStack(item));
+            return StandIn.For<IPlayer>("get_InventoryManager", StandIn.For<IPlayerInventoryManager>("get_ActiveHotbarSlot", slot));
+        }
+
+        /// <summary>An object that only knows the answer to one call; every other call gives nothing.</summary>
+        public class StandIn : DispatchProxy
+        {
+            private string call;
+            private object answer;
+
+            public static T For<T>(string call, object answer) where T : class
+            {
+                T t = Create<T, StandIn>();
+                var s = (StandIn)(object)t;
+                s.call = call;
+                s.answer = answer;
+                return t;
+            }
+
+            protected override object Invoke(MethodInfo m, object[] args)
+            {
+                if (m.Name == call) return answer;
+                return m.ReturnType.IsValueType && m.ReturnType != typeof(void) ? Activator.CreateInstance(m.ReturnType) : null;
+            }
         }
 
         // ---------------------------------------------------------------- world
@@ -369,7 +418,7 @@ namespace BeeGenetics
                 for (int dz = -2; dz <= 2; dz++)
                 {
                     ba.SetBlock(granite.Id, At(dx, 0, dz));
-                    for (int dy = 1; dy <= 3; dy++) ba.SetBlock(0, At(dx, dy, dz));
+                    for (int dy = 1; dy <= 5; dy++) ba.SetBlock(0, At(dx, dy, dz));
                 }
             var cfg = BeeGeneticsModSystem.Config;
 
@@ -442,6 +491,8 @@ namespace BeeGenetics
                 ItemStack waiting = apiary.Inventory[BlockEntityApiary.QueenSlot].Itemstack;
                 Check("an apiary that fills up while catching up waits", apiary.Status == "status-full" && ItemBee.GetAge(waiting) == 1, $"{apiary.Status}, age {ItemBee.GetAge(waiting)}");
                 cfg.ProductionMultiplier = normalYield;
+
+                TestFullApiary(apiary, filler);
 
                 var tree = new TreeAttribute();
                 apiary.ToTreeAttributes(tree);
@@ -561,8 +612,147 @@ namespace BeeGenetics
                     rep.Inventory[1].StackSize == 1 && rep.Inventory[2].Empty && ItemGeneTemplate.IsTemplate(rep.Inventory[0].Itemstack), "");
             }
 
+            TestPower();
+
             float temp = ba.GetClimateAt(At(0, 1, 0), EnumGetClimateMode.NowValues)?.Temperature ?? float.NaN;
             Add($"INFO temperature at the test site: {temp:0.#} °C");
+        }
+
+        /// <summary>A queen on her last cycle waits until there is room for a princess, two drones and her product.</summary>
+        private void TestFullApiary(BlockEntityApiary apiary, Item filler)
+        {
+            var cfg = BeeGeneticsModSystem.Config;
+            void Fill(int freeSlots)
+            {
+                for (int i = 0; i < BlockEntityApiary.OutputCount; i++)
+                {
+                    apiary.Inventory[BlockEntityApiary.FirstOutput + i].Itemstack = i < freeSlots ? null : new ItemStack(filler, filler.MaxStackSize);
+                }
+            }
+            Genome g = Genome.ForSpecies("forest");
+            ItemStack last = ItemBee.Create(World, ItemBee.Queen, g, g);
+            ItemBee.SetAge(last, ItemBee.Lifespan(last) - 1);
+            apiary.Inventory[BlockEntityApiary.QueenSlot].Itemstack = last;
+            apiary.Inventory[BlockEntityApiary.DroneSlot].Itemstack = null;
+            Fill(3);
+            apiary.Step(cfg.ApiaryCycleHours * 2, 14);
+            Check("a dying queen waits when her young and products don't all fit", ItemBee.IsBee(apiary.Inventory[0].Itemstack, ItemBee.Queen)
+                && apiary.Status == "status-full" && apiary.FreeOutputSlots() == 3, $"{apiary.Status}, {apiary.FreeOutputSlots()} free");
+            Fill(4);
+            apiary.Step(0, 14);
+            List<ItemStack> outs = Outputs(apiary);
+            Check("with room for all of it she leaves a princess and two drones in the apiary", apiary.Inventory[0].Empty
+                && outs.Count(s => ItemBee.IsBee(s, ItemBee.Princess)) == 1 && outs.Where(s => ItemBee.IsBee(s, ItemBee.Drone)).Sum(s => s.StackSize) == 2,
+                string.Join(", ", outs.Select(s => s.StackSize + "x" + s.Collectible.Code.Path)));
+        }
+
+        // ---- mechanical power: three machines on top of each other, turned from above through a gear
+
+        private BEBehaviorMPBase Mech(BlockPos pos) => World.BlockAccessor.GetBlockEntity(pos)?.GetBehavior<BEBehaviorMPBase>();
+
+        private void PlaceLikeAPlayer(string code, BlockPos pos)
+        {
+            Block b = GetBlock(code);
+            string failure = "";
+            bool ok = b.TryPlaceBlock(World, null, new ItemStack(b), new BlockSelection { Position = pos, Face = BlockFacing.UP }, ref failure);
+            if (!ok) Fail("placing " + code, failure);
+        }
+
+        private void TestPower()
+        {
+            IBlockAccessor ba = World.BlockAccessor;
+            var cfg = BeeGeneticsModSystem.Config;
+            Block Gear(char a, char b) => World.Blocks.FirstOrDefault(x => x is BlockAngledGears && x.Variant["orientation"] is string o && o.Length == 2 && o.Contains(a) && o.Contains(b));
+            Block gear = Gear('e', 'd'), gearUp = Gear('e', 'u');
+            Block rotor = World.Blocks.FirstOrDefault(b => b is BlockCreativeRotor && b.Variant["side"] == "east");
+            if (gear == null || gearUp == null || rotor == null) { Fail("mechanical power", "no vanilla angled gear or creative rotor"); return; }
+
+            // in the air between the machines above, so it stays in the chunk that is loaded for sure
+            BlockPos bottom = At(5, 2, 0), middle = At(5, 3, 0), top = At(5, 4, 0), rotorPos = At(6, 5, 0);
+            PlaceLikeAPlayer("sampler", bottom);
+            PlaceLikeAPlayer("mutatron", middle);
+            PlaceLikeAPlayer("industrialapiary", top);
+            ba.SetBlock(gear.Id, At(5, 5, 0));
+            ba.SetBlock(rotor.Id, rotorPos);
+            MechanicalNetwork net = Mech(rotorPos)?.Network;
+            Check("power goes through a stack of three machines", net != null && new[] { top, middle, bottom }.All(p => Mech(p)?.Network == net),
+                $"rotor {net?.networkId}, top {Mech(top)?.NetworkId}, middle {Mech(middle)?.NetworkId}, bottom {Mech(bottom)?.NetworkId}");
+
+            foreach (BlockPos p in new[] { top, middle, bottom })
+            {
+                // the machine must be drawn as a normal block, from a shape the game can still find
+                Block b = ba.GetBlock(p);
+                Check($"{b.Code.Path} stands still while powered", Mech(p)?.Shape == null && !ba.GetBlockEntity(p).OnTesselation(null, null), "drawn as a turning part");
+                Check($"{b.Code.Path} keeps the path of its shape", b.Shape.Base.Path == "block/machine", b.Shape.Base.ToString());
+            }
+
+            if (net != null && ba.GetBlockEntity(top) is BlockEntityIndustrialApiary ind)
+            {
+                net.Speed = cfg.MinPowerSpeed * 1.01f;
+                Check("a barely turning industrial apiary is no slower than a wooden one", ind.CycleRate >= 1f, $"{ind.CycleRate}");
+                net.Speed = 0.43f; // what one windmill with five sails reaches in a good wind with one machine on it
+                Check("on one good windmill the industrial apiary is about twice as fast as a wooden one", ind.CycleRate > 1.7f && ind.CycleRate < 2.3f, $"{ind.CycleRate}");
+                TestCatchUp(ind);
+            }
+
+            ba.SetBlock(0, middle);
+            net = Mech(rotorPos)?.Network;
+            Check("without the middle machine the one above it still has power", net != null && Mech(top)?.Network == net, "no network");
+            Check("without the middle machine the one below it is cut off", net != null && Mech(bottom) != null && Mech(bottom).Network != net, "still turned by the rotor");
+            PlaceLikeAPlayer("mutatron", middle);
+            Check("putting the middle machine back brings the power back", Mech(bottom)?.Network != null && Mech(bottom).Network == Mech(top)?.Network, "no network");
+
+            // turned from below: a machine that closes the gap between one with power and one without
+            ba.SetBlock(0, rotorPos);
+            for (int y = 5; y >= 2; y--) ba.SetBlock(0, At(5, y, 0));
+            rotorPos = At(6, 2, 0);
+            PlaceLikeAPlayer("sampler", At(5, 3, 0));
+            PlaceLikeAPlayer("mutatron", At(5, 5, 0));
+            ba.SetBlock(gearUp.Id, At(5, 2, 0)); // after the machine: a gear drops a side that leads nowhere
+            ba.SetBlock(rotor.Id, rotorPos);
+            PlaceLikeAPlayer("imprinter", At(5, 4, 0));
+            net = Mech(rotorPos)?.Network;
+            Check("a machine placed between one with power and one without connects both", net != null && new[] { 3, 4, 5 }.All(y => Mech(At(5, y, 0))?.Network == net),
+                $"rotor {net?.networkId}, bottom to top {Mech(At(5, 3, 0))?.NetworkId}, {Mech(At(5, 4, 0))?.NetworkId}, {Mech(At(5, 5, 0))?.NetworkId}");
+        }
+
+        /// <summary>Loads a saved industrial apiary without its power, 24 game hours later, as after coming back to it.</summary>
+        private void TestCatchUp(BlockEntityIndustrialApiary ind)
+        {
+            var cfg = BeeGeneticsModSystem.Config;
+            float normalDegrees = cfg.ClimateUpgradeDegrees;
+            cfg.ClimateUpgradeDegrees = 500; // whatever the weather is here
+            Genome g = Genome.ForSpecies("temporal"); // lives 16 cycles
+            ind.Inventory[BlockEntityApiary.QueenSlot].Itemstack = ItemBee.Create(World, ItemBee.Queen, g, g);
+            ind.Inventory[ind.FirstUpgrade].Itemstack = new ItemStack(GetItem("upgrade-climate"));
+            ind.TickForTest(0.5f);
+            float rate = ind.CycleRate;
+            var saved = new TreeAttribute();
+            ind.ToTreeAttributes(saved);
+
+            int AgeAfter(double hoursAway, bool oldSave)
+            {
+                BlockPos p = At(9, 1, 0);
+                World.BlockAccessor.SetBlock(0, p);
+                World.BlockAccessor.SetBlock(GetBlock("industrialapiary").Id, p);
+                var tree = (TreeAttribute)saved.Clone();
+                tree.SetInt("posx", p.X); tree.SetInt("posy", p.InternalY); tree.SetInt("posz", p.Z);
+                tree.SetDouble("lastHours", World.Calendar.TotalHours - hoursAway);
+                if (oldSave) tree.RemoveAttribute("lastRate");
+                var be = (BlockEntityIndustrialApiary)World.BlockAccessor.GetBlockEntity(p);
+                be.FromTreeAttributes(tree, World);
+                be.TickForTest(0.5f);
+                int age = ItemBee.GetAge(be.Inventory[BlockEntityApiary.QueenSlot].Itemstack);
+                be.TickForTest(0.5f);
+                Check("after catching up, an apiary without power says so", be.Status == "status-nopower", be.Status);
+                return age;
+            }
+
+            int expected = (int)(24 * rate / cfg.ApiaryCycleHours);
+            int caughtUp = AgeAfter(24, false);
+            Check("an industrial apiary catches up on 24 hours away at the rate it ran at", Math.Abs(caughtUp - expected) <= 1 && expected > 10, $"{caughtUp} cycles, expected {expected}");
+            Check("an industrial apiary from version 1.0.0 still loads", AgeAfter(24, true) == 0, "made cycles without a saved rate");
+            cfg.ClimateUpgradeDegrees = normalDegrees;
         }
 
         // ---------------------------------------------------------------- reporting

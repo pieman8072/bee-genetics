@@ -1,5 +1,7 @@
+using HarmonyLib;
 using Vintagestory.API.Common;
 using Vintagestory.API.Server;
+using Vintagestory.GameContent;
 
 namespace BeeGenetics
 {
@@ -9,6 +11,11 @@ namespace BeeGenetics
 
         /// <summary>Server settings (ModConfig/beegenetics.json). Clients keep the defaults.</summary>
         public static ModConfig Config { get; private set; } = new ModConfig();
+
+        /// <summary>Name of the machines' power behaviour in the block types.</summary>
+        public const string PowerBehavior = "beegenetics.MPMachine";
+
+        private static Harmony harmony;
 
         public override void Start(ICoreAPI api)
         {
@@ -27,6 +34,14 @@ namespace BeeGenetics
             api.RegisterBlockEntityClass("beegenetics.Sampler", typeof(BlockEntitySampler));
             api.RegisterBlockEntityClass("beegenetics.Imprinter", typeof(BlockEntityImprinter));
             api.RegisterBlockEntityClass("beegenetics.Replicator", typeof(BlockEntityReplicator));
+            api.RegisterBlockEntityBehaviorClass(PowerBehavior, typeof(BEBehaviorBeeMachine));
+
+            // Client and server share one process in single player: patch once.
+            if (harmony == null)
+            {
+                harmony = new Harmony(ModId);
+                harmony.PatchAll(typeof(BeeGeneticsModSystem).Assembly);
+            }
         }
 
         public override void StartServerSide(ICoreServerAPI sapi)
@@ -60,7 +75,24 @@ namespace BeeGenetics
         public override void Dispose()
         {
             Config = new ModConfig();
+            harmony?.UnpatchAll(ModId);
+            harmony = null;
             base.Dispose();
+        }
+    }
+
+    /// <summary>
+    /// The game asks the block before the item in hand, and a skep answers a right-click by jumping into the player's
+    /// bag slot. With the bee scoop in hand it lets the scoop have the click, as vanilla does for its beenades.
+    /// </summary>
+    [HarmonyPatch(typeof(BlockSkep), nameof(BlockSkep.OnBlockInteractStart))]
+    public static class PatchSkepInteract
+    {
+        public static bool Prefix(IPlayer byPlayer, ref bool __result)
+        {
+            if (byPlayer?.InventoryManager?.ActiveHotbarSlot?.Itemstack?.Collectible is not ItemBeeScoop) return true;
+            __result = false;
+            return false;
         }
     }
 
@@ -70,7 +102,10 @@ namespace BeeGenetics
         /// <summary>Game hours per queen cycle in a wooden apiary (each cycle makes products and ages the queen by one).</summary>
         public double ApiaryCycleHours { get; set; } = 3;
 
-        /// <summary>The industrial apiary runs this many times faster than a wooden one at power speed 1.</summary>
+        /// <summary>
+        /// Extra speed of the industrial apiary per unit of power speed, on top of a wooden apiary's speed. 2 = about twice as
+        /// fast as a wooden one on one good windmill (power speed 0.43), three times as fast at power speed 1.
+        /// </summary>
         public float IndustrialApiarySpeed { get; set; } = 2f;
 
         /// <summary>All products are multiplied by this.</summary>

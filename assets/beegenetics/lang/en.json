@@ -8,7 +8,7 @@
   "item-genetemplate": "Gene template",
   "itemdesc-genetemplate": "A set of genes. Craft it with gene samples to add genes; the imprinter writes them into bees and the replicator grows new bees from it.",
   "item-beescoop": "Bee scoop",
-  "itemdesc-beescoop": "Right-click a wild beehive or a populated skep to catch a princess and two drones. Which species you get depends on the local temperature.",
+  "itemdesc-beescoop": "Right-click a wild beehive or a populated skep to catch a princess and two drones. Which species you get depends on the local temperature. To pick a skep up, hold something else.",
   "item-mutagen": "Mutagen",
   "itemdesc-mutagen": "Used by the mutatron and the replicator.",
   "item-royaljelly": "Royal jelly",
@@ -49,7 +49,7 @@
   "status-idle": "Idle",
   "status-working": "Working",
   "status-nopower": "No mechanical power",
-  "status-full": "Output is full",
+  "status-full": "Not enough room in the output",
   "status-noqueen": "Needs a princess and a drone",
   "status-nodrone": "Needs a drone to mate the princess",
   "status-toocold": "Too cold for this queen",
@@ -126,7 +126,7 @@
   "allele-tolerance-medium": "Medium",
   "allele-tolerance-high": "High",
   "block-industrialapiary": "Industrial apiary",
-  "blockdesc-industrialapiary": "A powered apiary: queens work faster with mechanical power, and four upgrade slots tune it. Runs on mechanical power from an axle above or below.",
+  "blockdesc-industrialapiary": "A powered apiary: the faster it is turned, the faster the queens work, and always faster than in a wooden apiary. Four upgrade slots tune it. Runs on mechanical power from an axle above or below.",
   "machine-industrialapiary": "Industrial apiary",
   "block-mutatron": "Mutatron",
   "blockdesc-mutatron": "Forces a mutation: a princess, a drone and mutagen become a queen of the species their parents can mutate into. Runs on mechanical power from an axle above or below.",
@@ -150,5 +150,5 @@
   "itemdesc-upgrade-climate": "For the industrial apiary. Each one: queens tolerate 10 °C more heat or cold. Up to 4.",
   "item-upgrade-automation": "Automation upgrade",
   "itemdesc-upgrade-automation": "For the industrial apiary. Puts each new princess (and a drone) straight back in, so breeding never stops. One is enough.",
-  "handbook-guide-text": "Catching bees: craft a bee scoop and right-click a wild beehive or a populated skep. You get a princess and two drones. Cold places give Tundra bees, hot places Arid bees, and everywhere else Forest or Meadow bees.\n\nBreeding: put a princess and a drone in an apiary. They mate into a queen. Every few hours she makes her species' products (honeycomb, beeswax, resin, royal jelly...) while the temperature suits her. When her life is over she leaves a princess and some drones. Each gene of the young comes from one parent or the other, and when two species that can mutate breed, the young may become a new species.\n\nMutations: Forest + Meadow (or Forest + Tundra, Meadow + Arid) make Common. Any wild species + Common make Cultivated. Common + Cultivated make Noble or Diligent. Cultivated + Diligent make Industrious. Noble + Industrious make Imperial. Imperial + Industrious make the rare Temporal bee.\n\nGenes: every bee has two copies of each gene (species, speed, lifespan, fertility, temperature tolerance). The one that shows is the dominant one; the other is hidden but can still be passed on. Hold a bee to read its genes.\n\nMachines (they need mechanical power from an axle above or below, like a quern): the mutatron forces a mutation with mutagen; the genetic sampler copies one gene of a bee onto a blank sample; craft samples with a gene template to collect genes; the imprinter writes a sample or template into a bee; the replicator grows new drones (or princesses, with royal jelly) from a template. The industrial apiary is a faster powered apiary with upgrade slots."
+  "handbook-guide-text": "Catching bees: craft a bee scoop and right-click a wild beehive or a populated skep. You get a princess and two drones. Cold places give Tundra bees, hot places Arid bees, and everywhere else Forest or Meadow bees.\n\nBreeding: put a princess and a drone in an apiary. They mate into a queen. Every few hours she makes her species' products (honeycomb, beeswax, resin, royal jelly...) while the temperature suits her. When her life is over she leaves a princess and some drones. Each gene of the young comes from one parent or the other, and when two species that can mutate breed, the young may become a new species.\n\nMutations: Forest + Meadow (or Forest + Tundra, Meadow + Arid) make Common. Any wild species + Common make Cultivated. Common + Cultivated make Noble or Diligent. Cultivated + Diligent make Industrious. Noble + Industrious make Imperial. Imperial + Industrious make the rare Temporal bee.\n\nGenes: every bee has two copies of each gene (species, speed, lifespan, fertility, temperature tolerance). The one that shows is the dominant one; the other is hidden but can still be passed on. Hold a bee to read its genes.\n\nMachines (they need mechanical power from an axle above or below, like a quern; power goes straight through a machine, so you can stack them): the mutatron forces a mutation with mutagen; the genetic sampler copies one gene of a bee onto a blank sample; craft samples with a gene template to collect genes; the imprinter writes a sample or template into a bee; the replicator grows new drones (or princesses, with royal jelly) from a template. The industrial apiary is a faster powered apiary with upgrade slots."
 }

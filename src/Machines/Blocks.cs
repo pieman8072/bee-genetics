@@ -42,16 +42,19 @@ namespace BeeGenetics
 
     /// <summary>
     /// Powered machines (industrial apiary, mutatron, sampler, imprinter, replicator). Like the vanilla quern they take
-    /// mechanical power from a vertical axle above or below.
+    /// mechanical power from a vertical axle above or below, or from another machine there.
     /// </summary>
     public class BlockBeeMachine : BlockMPBase
     {
         public override bool TryPlaceBlock(IWorldAccessor world, IPlayer byPlayer, ItemStack itemstack, BlockSelection blockSel, ref string failureCode)
         {
             bool ok = base.TryPlaceBlock(world, byPlayer, itemstack, blockSel, ref failureCode);
-            if (ok && !tryConnect(world, byPlayer, blockSel.Position, BlockFacing.UP))
+            if (ok)
             {
-                tryConnect(world, byPlayer, blockSel.Position, BlockFacing.DOWN);
+                // tryConnect only says there is something to connect to. A machine above may have no power itself, so
+                // still try below. Joining one side brings in the other.
+                tryConnect(world, byPlayer, blockSel.Position, BlockFacing.UP);
+                if (GetNetwork(world, blockSel.Position) == null) tryConnect(world, byPlayer, blockSel.Position, BlockFacing.DOWN);
             }
             return ok;
         }

@@ -4,7 +4,7 @@
   "entityClass": "beegenetics.Sampler",
   "entityBehaviors": [
     {
-      "name": "MPConsumer",
+      "name": "beegenetics.MPMachine",
       "properties": {
         "resistance": 0.2
       }

@@ -12,7 +12,8 @@ Craft a **bee scoop** (four flax fibres and a stick) and right-click a wild beeh
 - hot places: **Arid**
 - everywhere else: **Forest** or **Meadow**
 
-A wild hive is used up; a skep is left empty, ready for a new swarm.
+A wild hive is used up; a skep is left empty, ready for a new swarm. With the scoop in your hand skeps stay where they
+are; use an empty hand or any other item to pick one up.
 
 ## Breeding in the apiary
 Put a princess and a drone in an **apiary** (planks and a honeycomb). They mate into a **queen**. Every few game
@@ -39,10 +40,12 @@ Noble and Imperial bees make **royal jelly**, Diligent and Industrious bees extr
 sometimes a **rusty gear**.
 
 ## Gene machines
-All machines run on **mechanical power** from a vertical axle above or below, like the quern. Build them from a
-**machine casing** (eight iron ingots and a rusty gear).
+All machines run on **mechanical power** from a vertical axle above or below, like the quern. Power goes straight through
+a machine, so you can stack them; each one needs its own share of it. Build them from a **machine casing** (eight iron
+ingots and a rusty gear).
 
-- **Industrial apiary**: a faster, powered apiary with four upgrade slots.
+- **Industrial apiary**: a faster, powered apiary with four upgrade slots. The faster it is turned, the faster the queens
+  work: about twice as fast as in a wooden apiary on one good windmill.
   - *Production*: +25% products each (up to 8).
   - *Lifespan*: queens live 25% fewer cycles, so generations come faster (up to 4).
   - *Mutation*: +50% mutation chance each (up to 4).

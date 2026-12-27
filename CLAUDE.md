@@ -18,13 +18,22 @@ brings its own genetics, apiary and the Gendustry-style machines.
 - `src/Machines/`: `BlockEntityBeeMachine : BlockEntityOpenableContainer` (filtered slots, output slots, status/progress
   synced in the tree, one `GuiDialogBeeMachine` for all), `BlockEntityJobMachine` (timed jobs via `RunJob`), apiaries
   (game-hour based cycles, catch-up capped at 72 h), and the four gene machines.
-- Powered blocks are `BlockBeeMachine : BlockMPBase` with the vanilla `MPConsumer` BE behaviour, connecting up/down only
-  (copied from vanilla `BlockQuern`). Speed = `BEBehaviorMPConsumer.TrueSpeed`.
+- Powered blocks are `BlockBeeMachine : BlockMPBase` (from vanilla `BlockQuern`), connecting up/down only, with our
+  `BEBehaviorBeeMachine : BEBehaviorMPConsumer` (`beegenetics.MPMachine`). **Don't go back to plain `MPConsumer`:** without
+  a `mechPartShape` it draws the whole block as a turning part and rewrites `Block.Shape.Base` of the block type
+  (`shapes/...json`), after which the client can't find the shape for the block's normal model. Ours has no turning part
+  and lets power through, so machines stack. Speed = `TrueSpeed`; one 5-sail windmill gives one machine at most 0.44.
+- Industrial apiary rate = 1 + speed x `IndustrialApiarySpeed` while powered. Its last rate is saved (`lastRate`) for
+  the catch-up: networks always start from standstill when loaded, so the first tick can't use the current speed.
+- `Step` only runs a cycle if `HasRoomForCycle()` (worst case: no two of the young stack).
+- The game asks the block before the held item, and `BlockSkep` takes every right-click: `PatchSkepInteract` (Harmony)
+  lets the scoop have it.
 
 ## Testing
 - `src/SelfTest.cs`: registries, lang, recipes, genetics maths (dominance, crossing, mutation rates with a seeded
-  Random), items, scoop target detection on vanilla skeps/hives, and every machine placed in the world and driven
-  through `Step` / `ProcessNow` / `TickForTest`.
-- Not testable in CI: dialogs, right-clicks, actual mechanical power from an axle, models and textures.
+  Random), items, scoop target detection on vanilla skeps/hives, the skep patch (with a stand-in player), and every
+  machine placed in the world and driven through `Step` / `ProcessNow` / `TickForTest`. `TestPower` builds a stack of
+  machines under a real gear and creative rotor.
+- Not testable in CI: dialogs, other right-clicks, how the machines look in the world.
 - Vanilla game code for 1.22.7: the `anegostudios` repos' `master` history has "Updated to Version 1.22.7" commits
   (the `stable` branch is old, 1.20). `git clone --filter=blob:none` then check out that commit.

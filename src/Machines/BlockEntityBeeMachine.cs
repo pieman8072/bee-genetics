@@ -161,8 +161,7 @@ namespace BeeGenetics
             foreach (ItemSlot slot in inventory)
             {
                 if (slot is not ItemSlotOutput || slot.Empty) continue;
-                int canMerge = Math.Min(slot.Itemstack.Collectible.GetMergableQuantity(slot.Itemstack, stack, EnumMergePriority.AutoMerge),
-                    slot.Itemstack.Collectible.MaxStackSize - slot.Itemstack.StackSize);
+                int canMerge = MergeRoom(slot, stack);
                 if (canMerge <= 0) continue;
                 int moved = Math.Min(canMerge, stack.StackSize);
                 slot.Itemstack.StackSize += moved;
@@ -181,13 +180,33 @@ namespace BeeGenetics
         }
 
         /// <summary>Whether at least one output slot is empty.</summary>
-        public bool HasFreeOutputSlot()
+        public bool HasFreeOutputSlot() => FreeOutputSlots() > 0;
+
+        public int FreeOutputSlots()
         {
+            int free = 0;
             foreach (ItemSlot slot in inventory)
             {
-                if (slot is ItemSlotOutput && slot.Empty) return true;
+                if (slot is ItemSlotOutput && slot.Empty) free++;
             }
-            return false;
+            return free;
+        }
+
+        /// <summary>How many of this stack fit onto the stacks already in the output slots.</summary>
+        protected int RoomInOutputStacks(ItemStack stack)
+        {
+            int room = 0;
+            foreach (ItemSlot slot in inventory)
+            {
+                if (slot is ItemSlotOutput && !slot.Empty) room += MergeRoom(slot, stack);
+            }
+            return room;
+        }
+
+        private static int MergeRoom(ItemSlot slot, ItemStack stack)
+        {
+            CollectibleObject c = slot.Itemstack.Collectible;
+            return Math.Max(0, Math.Min(c.GetMergableQuantity(slot.Itemstack, stack, EnumMergePriority.AutoMerge), c.MaxStackSize - slot.StackSize));
         }
 
         public string StatusText()

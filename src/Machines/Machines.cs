@@ -68,6 +68,12 @@ namespace BeeGenetics
         protected double lastHours = -1;
         protected float cycleProgress;
 
+        /// <summary>The rate it last ran at. Saved, for catching up on the time nobody was near.</summary>
+        private float lastRate;
+        private float loadedSeconds;
+        /// <summary>How long an axle may take to get going after the machine is loaded, before no power counts as no power.</summary>
+        private const float SpinUpSeconds = 30;
+
         public override string MachineKey => "apiary";
         public override bool NeedsPower => false;
         protected virtual int UpgradeSlotCount => 0;
@@ -75,7 +81,7 @@ namespace BeeGenetics
         public int FirstUpgrade => FirstOutput + OutputCount;
 
         /// <summary>How fast cycles run here compared to the wooden apiary (0 = stopped).</summary>
-        protected virtual float CycleRate => 1f;
+        public virtual float CycleRate => 1f;
 
         protected override ItemSlot CreateSlot(int id, InventoryBase self)
         {
@@ -129,7 +135,19 @@ namespace BeeGenetics
             if (lastHours < 0) lastHours = now;
             double hours = Math.Min(Math.Max(0, now - lastHours), MaxCatchUpHours);
             lastHours = now;
-            Step(hours * CycleRate, CurrentTemperature(), CycleRate > 0);
+            // The first tick covers the time nobody was near. Mechanical power starts from standstill whenever it is loaded,
+            // so that time counts at the rate the apiary ran at before.
+            float rate = loadedSeconds == 0 && lastRate > 0 ? lastRate : CycleRate;
+            loadedSeconds += Math.Max(dt, 0.001f);
+            Step(hours * rate, CurrentTemperature(), rate > 0);
+
+            float rateNow = CycleRate;
+            if (rateNow > 0 || loadedSeconds > SpinUpSeconds)
+            {
+                bool started = rateNow > 0, wasRunning = lastRate > 0;
+                lastRate = rateNow;
+                if (started != wasRunning) MarkDirty();
+            }
         }
 
         /// <summary>Mates a princess with a drone if both are in place. Returns whether it did.</summary>
@@ -178,9 +196,9 @@ namespace BeeGenetics
             int guard = 0;
             while (cycleProgress >= 1f && guard++ < 64)
             {
-                if (!HasFreeOutputSlot())
+                if (!HasRoomForCycle())
                 {
-                    // filled up while catching up after being unloaded: wait, instead of throwing things on the ground
+                    // wait with a finished cycle, instead of throwing things on the ground
                     Status = "status-full";
                     cycleProgress = 1f;
                     break;
@@ -201,6 +219,37 @@ namespace BeeGenetics
             return Math.Max(1, (int)Math.Round(ItemBee.Lifespan(queen) * Math.Pow(0.75, Upgrades("lifespan"))));
         }
 
+        /// <summary>How many of a product a cycle makes on average.</summary>
+        private double Expected(BeeProduct p, Genome g)
+        {
+            return p.Chance * (Alleles.SpeedMultiplier(g.Active(Chromosome.Speed))
+                               * (1f + BeeGeneticsModSystem.Config.ProductionUpgradeBonus * Upgrades("production"))
+                               * BeeGeneticsModSystem.Config.ProductionMultiplier);
+        }
+
+        /// <summary>
+        /// Whether the output slots can take everything the queen's next cycle may make. Each of the young counts as a slot
+        /// of its own, as bees with different genes don't stack.
+        /// </summary>
+        public bool HasRoomForCycle()
+        {
+            ItemStack q = inventory[QueenSlot].Itemstack;
+            Genome g = ItemBee.GetGenome(q);
+            int needed = 0;
+            foreach (BeeProduct p in BeeSpecies.Get(g.Species)?.Products ?? new BeeProduct[0])
+            {
+                int most = (int)Math.Ceiling(Expected(p, g));
+                Item item = most > 0 ? Api.World.GetItem(new AssetLocation(p.Code)) : null;
+                if (item != null && RoomInOutputStacks(new ItemStack(item, most)) < most) needed++;
+            }
+            if (ItemBee.GetAge(q) + 1 >= EffectiveLifespan(q))
+            {
+                needed += 1 + Alleles.Offspring(g.Active(Chromosome.Fertility));
+                if (Upgrades("automation") > 0) needed -= inventory[DroneSlot].Empty ? 2 : 1; // these go straight back in
+            }
+            return FreeOutputSlots() >= Math.Max(1, needed);
+        }
+
         /// <summary>One cycle: products, ageing, and offspring when the queen's life is over. Returns false if she died.</summary>
         public bool DoCycle()
         {
@@ -218,12 +267,9 @@ namespace BeeGenetics
             bool dies = age >= EffectiveLifespan(q);
             if (dies) Die(q);
 
-            float mult = Alleles.SpeedMultiplier(g.Active(Chromosome.Speed))
-                         * (1f + BeeGeneticsModSystem.Config.ProductionUpgradeBonus * Upgrades("production"))
-                         * BeeGeneticsModSystem.Config.ProductionMultiplier;
             foreach (BeeProduct p in species?.Products ?? new BeeProduct[0])
             {
-                double expected = p.Chance * mult;
+                double expected = Expected(p, g);
                 int n = (int)expected + (rnd.NextDouble() < expected - Math.Floor(expected) ? 1 : 0);
                 if (n <= 0) continue;
                 Item item = Api.World.GetItem(new AssetLocation(p.Code));
@@ -275,6 +321,7 @@ namespace BeeGenetics
             base.ToTreeAttributes(tree);
             tree.SetDouble("lastHours", lastHours);
             tree.SetFloat("cycleProgress", cycleProgress);
+            tree.SetFloat("lastRate", lastRate);
         }
 
         public override void FromTreeAttributes(ITreeAttribute tree, IWorldAccessor worldForResolving)
@@ -282,16 +329,17 @@ namespace BeeGenetics
             base.FromTreeAttributes(tree, worldForResolving);
             lastHours = tree.GetDouble("lastHours", -1);
             cycleProgress = tree.GetFloat("cycleProgress");
+            lastRate = tree.GetFloat("lastRate");
         }
     }
 
-    /// <summary>Powered apiary: cycles run faster with power, and four upgrade slots.</summary>
+    /// <summary>Powered apiary: with power it is always faster than the wooden one, and it has four upgrade slots.</summary>
     public class BlockEntityIndustrialApiary : BlockEntityApiary
     {
         public override string MachineKey => "industrialapiary";
         public override bool NeedsPower => true;
         protected override int UpgradeSlotCount => 4;
-        protected override float CycleRate => HasPower ? WorkSpeed * BeeGeneticsModSystem.Config.IndustrialApiarySpeed : 0f;
+        public override float CycleRate => HasPower ? 1f + Math.Max(0f, WorkSpeed * BeeGeneticsModSystem.Config.IndustrialApiarySpeed) : 0f;
     }
 
     // ------------------------------------------------------------------ gene machines

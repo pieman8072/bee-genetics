@@ -21,7 +21,7 @@ SPECIES = [
 BEE_TYPES = [("princess", "princess"), ("drone", "drone"), ("queen", "queen")]
 MACHINES = {  # key: (display name, entity class, accent colour, description)
     "industrialapiary": ("Industrial apiary", "beegenetics.IndustrialApiary", (230, 180, 40),
-                         "A powered apiary: queens work faster with mechanical power, and four upgrade slots tune it."),
+                         "A powered apiary: the faster it is turned, the faster the queens work, and always faster than in a wooden apiary. Four upgrade slots tune it."),
     "mutatron": ("Mutatron", "beegenetics.Mutatron", (90, 220, 90),
                  "Forces a mutation: a princess, a drone and mutagen become a queen of the species their parents can mutate into."),
     "sampler": ("Genetic sampler", "beegenetics.Sampler", (80, 150, 240),
@@ -348,7 +348,7 @@ w("blocktypes/apiary.json", {
 for key, (name, ecls, _, _) in MACHINES.items():
     w(f"blocktypes/{key}.json", {
         "code": key, "class": "beegenetics.Machine", "entityClass": ecls,
-        "entityBehaviors": [{"name": "MPConsumer", "properties": {"resistance": 0.2}}],
+        "entityBehaviors": [{"name": "beegenetics.MPMachine", "properties": {"resistance": 0.2}}],
         "shape": {"base": f"{MODID}:block/machine"},
         "textures": {"front": {"base": f"{MODID}:block/front-{key}"}, "side": {"base": f"{MODID}:block/machine-side"},
                      "top": {"base": f"{MODID}:block/machine-top"}},
@@ -410,7 +410,7 @@ lang = {
     "item-genetemplate": "Gene template",
     "itemdesc-genetemplate": "A set of genes. Craft it with gene samples to add genes; the imprinter writes them into bees and the replicator grows new bees from it.",
     "item-beescoop": "Bee scoop",
-    "itemdesc-beescoop": "Right-click a wild beehive or a populated skep to catch a princess and two drones. Which species you get depends on the local temperature.",
+    "itemdesc-beescoop": "Right-click a wild beehive or a populated skep to catch a princess and two drones. Which species you get depends on the local temperature. To pick a skep up, hold something else.",
     "item-mutagen": "Mutagen",
     "itemdesc-mutagen": "Used by the mutatron and the replicator.",
     "item-royaljelly": "Royal jelly",
@@ -440,7 +440,7 @@ lang = {
     "status-idle": "Idle",
     "status-working": "Working",
     "status-nopower": "No mechanical power",
-    "status-full": "Output is full",
+    "status-full": "Not enough room in the output",
     "status-noqueen": "Needs a princess and a drone",
     "status-nodrone": "Needs a drone to mate the princess",
     "status-toocold": "Too cold for this queen",
@@ -481,7 +481,8 @@ lang["handbook-guide-text"] = (
     "make Imperial. Imperial + Industrious make the rare Temporal bee.\n\n"
     "Genes: every bee has two copies of each gene (species, speed, lifespan, fertility, temperature tolerance). The one "
     "that shows is the dominant one; the other is hidden but can still be passed on. Hold a bee to read its genes.\n\n"
-    "Machines (they need mechanical power from an axle above or below, like a quern): the mutatron forces a mutation "
+    "Machines (they need mechanical power from an axle above or below, like a quern; power goes straight through a machine, "
+    "so you can stack them): the mutatron forces a mutation "
     "with mutagen; the genetic sampler copies one gene of a bee onto a blank sample; craft samples with a gene template "
     "to collect genes; the imprinter writes a sample or template into a bee; the replicator grows new drones (or "
     "princesses, with royal jelly) from a template. The industrial apiary is a faster powered apiary with upgrade slots.")
